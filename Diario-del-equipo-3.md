@@ -11,7 +11,7 @@
 * 
 * Marín Saltó, Roger
 * López Diaz, Sergio
-* Vega Rodríguez, Álvaro
+* [Vega Rodríguez, Álvaro](https://github.com/alvvegrod)
 * Vidal Tevar, Gabriel
 
 ## Resumen total de reuniones empleadas en el equipo 

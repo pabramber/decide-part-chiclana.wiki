@@ -1,1 +1,17 @@
-TODO
+#  Decide-Dialga-Visualización
+
+* Grupo 3
+* Curso escolar: 2022/2023
+* Asignatura: Evolución y gestión de la configuración
+* Milestone en el que se entrega la documentación: M3
+
+
+## Miembros del equipo 
+* García de la Vega García, Francisco
+* 
+* Marín Saltó, Roger
+* López Diaz, Sergio
+* Vega Rodríguez, Álvaro
+* Vidal Tevar, Gabriel
+
+## Resumen total de reuniones empleadas en el equipo 

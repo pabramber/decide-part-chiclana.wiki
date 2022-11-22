@@ -2,7 +2,7 @@
 Es el proyecto que se va a encargar de evolucionar el software de decide. La organización para el mismo estará compuesta por tres equipos:
 | Nombre | Módulos acometidos | Coordinador |
 | --- | --- | --- |
-| decide-part-chiclana-1 | Votación y cabina de votación | [Alberto Bemo](https://github.com/albertobemo7) |
+| decide-part-chiclana-1 | Votación y cabina de votación | [Alberto Benítez](https://github.com/albertobemo7) |
 | decide-part-chiclana-2 | Autenticación, post-procesado y visualización | [Pablo Ramos](https://github.com/pabramber)|
 | decide-part-chiclana-3 | Censo | [Álvaro Vega](https://github.com/alvvegrod)|
 

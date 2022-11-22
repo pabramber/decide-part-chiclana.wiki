@@ -17,6 +17,6 @@ Se acordó llevar conjuntamente los siguientes conceptos:
 De igual forma, se ha llevado un [Diario de equipo de coordinadores](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-de-equipo-de-coordinadores) en la que se recogen las cómo se han tomado las decisiones comunes de los equipos y de los propios coordinadores.
 ## Documentación individual
 La documentación de cada grupo la podrá encontrar en la siguiente lista:
-* [Diario del equipo 1](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-1)
-* [Diario del equipo 2](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-2)
-* [Diario del equipo 3](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-3)
+* [Documentación del módulo de votación y cabina de votación](https://github.com/pabramber/decide-part-chiclana/wiki/Documentaci%C3%B3n-del-m%C3%B3dulo-de-votaci%C3%B3n-y-cabina-de-votaci%C3%B3n) - [Diario del equipo 1](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-1)
+* [Documentación del módulo de autenticación, post procesado y visualización](https://github.com/pabramber/decide-part-chiclana/wiki/Documentaci%C3%B3n-del-m%C3%B3dulo-de-autenticaci%C3%B3n,-post-procesado-y-visualizaci%C3%B3n) - [Diario del equipo 2](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-2)
+* [Documentación del módulo de censo](https://github.com/pabramber/decide-part-chiclana/wiki/Documentaci%C3%B3n-del-m%C3%B3dulo-de-censo) - [Diario del equipo 3](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-3)

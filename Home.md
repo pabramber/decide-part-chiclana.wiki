@@ -9,14 +9,14 @@ Es el proyecto que se va a encargar de evolucionar el software de decide. La org
 Cada equipo tiene un coordinador para realizar las tareas comunes que se describen en este documento. Con el fin de garantizar una mejor colaboración entre los distintos equipos de trabajo de la organización, se ha decidido que se seguirá las siguientes indicaciones.
 ## Documentación común
 Se acordó llevar conjuntamente los siguientes conceptos:
-1. Gestión del código
-2. Gestión de incidencias
-3. Gestión de la construcción e integración continua
-4. Gestión de las liberaciones, despliegue y entregas
+1. [Gestión del código](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
+2. [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-incidencias)
+3. [Gestión de la construcción e integración continua](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
+4. [Gestión de las liberaciones, despliegue y entregas](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-las-liberaciones,-despliegue-y-entregas)
 
-De igual forma, se ha llevado un Diario de equipo de coordinadores en la que se recogen las cómo se han tomado las decisiones comunes de los equipos y de los propios coordinadores.
+De igual forma, se ha llevado un [Diario de equipo de coordinadores](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-de-equipo-de-coordinadores) en la que se recogen las cómo se han tomado las decisiones comunes de los equipos y de los propios coordinadores.
 ## Documentación individual
 La documentación de cada grupo la podrá encontrar en la siguiente lista:
-* Diario del equipo 1
-* Diario del equipo 2
-* Diario del equipo 3
+* [Diario del equipo 1](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-1)
+* [Diario del equipo 2](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-2)
+* [Diario del equipo 3](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-3)

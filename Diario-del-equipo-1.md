@@ -14,11 +14,11 @@
 | [Toro Valle, Daniel](https://github.com/dantorval-us) | N/A |
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 2
+* Total de reuniones presenciales: 2
+* Total de reuniones virtuales: 0
+* Total de tiempo empleado en reuniones presenciales: 2,5 horas
+* Total de tiempo empleado en reuniones virtuales: 0
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01

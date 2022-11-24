@@ -63,3 +63,35 @@ Para asegurarnos de que el script es ejecutable realizamos:
 
 Por otro lado, para ejecutar la aplicación se usará, y deberemos añadir a requirements.txt, `gunicorn`. Con estos cambios ya podríamos hacer commit y pushear a remoto (en la rama deploy).
 
+Primero nos autenticamos en render.com o nos creamos una cuenta. La página principal resultante es de la forma:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203772137-cfcc74eb-6fa6-4c18-a7f1-4104c4fe1b52.png)
+
+Ahora debemos crear la base de datos PostgreSQL con el botón New PostgreSQL, e introducimos los datos que se nos muestra:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203773200-eb5a05d6-42d3-4c35-ab50-72feb175ffde.png)
+
+Una vez creado, debemos copiar la siguiente variable, ya que se la introduciremos al entorno en nuestro proyecto:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203773645-a1b1089a-77d4-4eff-96b1-c32dd83bd35b.png)
+
+A continuación le damos al botón New+ -> Web Service. Aquí, en caso de que no tengamos un link a nuestra cuenta de github, nos lo pedirá, pues en este paso se debe de especificar el repositorio:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203774163-59caa993-f59c-4c89-b07d-8222774f41b7.png)
+
+Una vez seleccionado, nos lleva a la página para completar el Web Service:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203774518-eaeedad7-b839-427d-8eb4-f8041153a04c.png)
+![imagen](https://user-images.githubusercontent.com/99967600/203774629-67bdcf25-5230-4431-ab6f-95a95208083f.png)
+![imagen](https://user-images.githubusercontent.com/99967600/203774907-a23f24cf-2d9f-48a4-ad9e-b3017547ec45.png)
+
+Al final de esta página vienen los ajustes avanzados, donde tendremos que especificar las variables que se usarán en el settings.py:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203775456-f24b48bc-fbf4-49e0-9fb4-bfb4402cc1a3.png)
+
+Para la `SECRET_KEY` basta con darle a generar. También dejaremos que que se despliegue automáticamente si detecta un push a la rama deploy:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203775702-a39c3dfb-fe0d-4348-afb7-414431fdd0a8.png)
+
+Le damos a crear.
+

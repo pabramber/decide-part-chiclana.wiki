@@ -8,11 +8,20 @@ En nuestra organización encontraremos fundamentalmente dos tipos de incidencias
 ## Etiquetas
 Las etiquetas nos permiten añadir un mayor detalle visual a nuestras incidencias, clasificándolas de una forma sencilla a la par que se ofrece mayor información sobre ellas. Utilizaremos 3 tipos de etiquetas:
 
-* **De estado**: aceptada, rechazada, en trámite o terminada.
+* **De estado**: aceptada, rechazada, en trámite, cancelada o terminada.
 * **De prioridad**: alta (1 día), normal (3 días) o baja (7 días), siendo el número de días el tiempo que se espera para su resolución.
 * **De alcance**: se refiere al módulo o módulos afectados (los módulos son los propios de decide: autenticación, votación, censo...)
 
 # Procedimiento
 ## Registro de incidencia
-En este proceso un miembro del equipo deberá crear una issue con el formato:
+- En este proceso un miembro del equipo deberá crear una issue con el formato:
 **fix/change: Título** en su cabecera, además de un cuerpo en el que se explique claramente la incidencia.
+- Adicionalmente, y si la incidencia se trata de un error, en el cuerpo se explicaría una guía paso a paso para reproducir el error, con objeto de facilitar al desarrollador su futura resolución.
+
+## Resolución de incidencia
+- Este proceso es la continuación del anterior y será realizado por otro miembro del equipo diferente al que realizó el registro.
+- El primer paso será la auto-asignación de la issue al desarrollador y el cambio de etiqueta de la issue de **aceptada** a **en trámite**.
+- A continuación, el desarrollador deberá resolver la issue. Pueden ocurrir dos situaciones:
+   * Resuelve exitosamente la issue. Entonces debe proceder a sustituir la etiqueda de estado por **terminada** y cerrar la issue.
+   * No es capaz de hallar su resolución. Entonces sustituye la etiqueta de estado por **cancelada** y otro desarrollador deberá iniciar de nuevo el proceso de resolución.
+

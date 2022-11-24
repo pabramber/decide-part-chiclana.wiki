@@ -20,10 +20,12 @@
 * [Repositorio de código](https://github.com/pabramber/decide-part-chiclana)
 
 ## Índice
-[1. Indicadores del proyecto](#1)  
-[2. Integración con otros equipos](#2)  
+[1. Resumen ejecutivo](#1)  
+[2. Descripción del sistema](#2)  
 
-### 1. Indicadores del proyecto <a name="1"></a>
+### 1. Resumen ejecutivo <a name="1"></a>
+
+* ### Indicadores del proyecto
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -35,8 +37,16 @@ Vidal Tevar, Gabriel | HH | XX | YY | ZZ | II | _Descripción breve_
 Ortiz Pagador, Alejandro | HH | XX | YY | ZZ | II | _Descripción breve_
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
-### 2. Integración con otros equipos <a name="2"></a>
+* ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 * [decide-part-chiclana-1](https://github.com/pabramber/decide-part-chiclana): módulo de votación y cabina de votación
 * [decide-part-chiclana-2](https://github.com/pabramber/decide-part-chiclana): autenticación, post procesado y visualización
 
+### 2. Descripción del sistema <a name="2"></a>
+El censo se encarga.....
+
+Cambios realizados en el sistema:
+* Frontend de administración de censo
+* Grupos en censo para filtrado y agrupar: Se crea una nueva vista donde se ven todos los votantes dentro del censo y además todos los filtros donde se podrán agrupar esos votantes de distintas maneras.
+* Importación de censo desde excel
+* Exportación de censo

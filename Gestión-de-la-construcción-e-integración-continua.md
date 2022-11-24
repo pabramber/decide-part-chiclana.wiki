@@ -53,4 +53,5 @@ En el **README.md** hemos incorporado los badges que provee codacy para reflejar
 ![image](https://user-images.githubusercontent.com/80700847/203788878-397aa7ac-ad4c-4ee3-b9ce-268b2ada20df.png)
 
 ## Render
+Es una plataforma encargada de realizar los despliegues:
 ### 6. Indicadores de calidad <a name="6"></a>

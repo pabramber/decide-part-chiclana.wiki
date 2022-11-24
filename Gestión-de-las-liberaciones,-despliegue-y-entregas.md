@@ -101,3 +101,12 @@ Le damos a crear y nos muestra los logs desplegándose. Si todo ha salido bien, 
 
 A continuación, como ya se ha dicho anteriormente, eliminamos la linea que crea el administrador del build.sh, que, al haciendo push esta vez a deploy, se desplega de forma automática sin tener que hacer nada más.
 
+### Proceso definido de entregas e identificación de las mismas
+Cada una de las entregas se corresponde con una versión estable del proyecto, como se ha comentado en el apartado Gestión del código fuente estas versiones estables se almacenarán en la rama master. Una vez se haya conseguido estabilizar, se realizará un merge a deploy para que entre a producción automáticamente con el despliegue continuo.
+
+Con respecto al versionado, otro elemento común a todos los equipos que conforman decide-part-chiclana, se realizará siguiendo la nomenclatura:
+
+`X.Y.Z`:
+* X: versiones mayores con cambios significativos
+* Y: versiones menores con cambios pequeños
+* Z: correciones de errores

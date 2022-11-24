@@ -14,8 +14,12 @@ La persona encargada de realizar la característica pertinente tendrá que hacer
 
 ## Plantilla para los commits, pull requests
 `<type>(<scope>): <title>`<br>
-
+ <br>
 `<body>`<br>
-`type: feat, fix, text`<br>
+`type: feat, fix, test`<br>
 `scope: init, update, end`<br>
 
+* Type: se indica si el commit es de una funcionalidad, un arreglo en fallos de código o para incluir tests.
+* Scope: se indica si el commit es el primero de su tipo, si es una actualización o el cierre del mismo.
+* Title: Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos.
+* Body: Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender los cambios realizados.

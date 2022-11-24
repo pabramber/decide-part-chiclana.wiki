@@ -25,15 +25,20 @@
 Acta correspondiente a la primera reunión online celebrada donde se constituye los integrantes del equipo de trabajo rellenando la consecuente acta fundacional, además de elección de módulos a acometer.
 * Asistentes: Gallardo Roco, Raúl; Gómez Arias, Nuria; Ortiz Guerra, Juan Antonio; Páez Páez, Jesús; Piñero Calera, Borja; Ramos Berciano, Pablo
 * Acuerdos tomados:
-  * Acuerdo 2022-1.A1: 
-  * Acuerdo 2022-1.A2:
-  * ...
+  * Acuerdo 2022-1.A1: Se acuerda la elección de Ramos Berciano Pablo como coordinador del grupo decide-part-chiclana-2.
+  * Acuerdo 2022-1.A2: Se acuerda Discord como plataforma para la gestión de las reuniones internas de trabajo.
+  * 
 
 ### Acta 2022-02
 Acta correspondiente a la segunda reunión, online, dónde nos repartimos los diferentes incrementos sugeridos en la [wiki de la asignatura](https://github.com/EGCETSII/decide/blob/master/doc/issues.md).
 * Asistentes: Gallardo Roco, Raúl; Gómez Arias, Nuria; Ortiz Guerra, Juan Antonio; Páez Páez, Jesús; Piñero Calera, Borja; Ramos Berciano, Pablo
 * Acuerdos tomados:
-  * Acuerdo 2022-2.A1: 
-  * Acuerdo 2022-2.A2:
-  * ...
+  * Acuerdo 2022-2.A1: Se deciden los incrementos que desarrollará nuestro grupo decide-part-chiclana-2 en la aplicación de Decide, los cuales son: Postprocesado, autenticación, visualización y una API de usuarios.
+  * Acuerdo 2022-2.A2: Se reparten los incrementos mencionados anteriormente entre cada miembro del equipo para evitar conflictos a la hora de fusionar cambios.
 
+### Acta 2022-03
+Acta correspondiente a la tercera reunión, online, dónde resolvemos las dudas indicadas por cada miembro a la hora del desarrollo.(https://github.com/EGCETSII/decide/blob/master/doc/issues.md).
+* Asistentes: Gallardo Roco, Raúl; Gómez Arias, Nuria; Ortiz Guerra, Juan Antonio; Páez Páez, Jesús; Piñero Calera, Borja; Ramos Berciano, Pablo
+* Acuerdos tomados:
+  * Acuerdo 2022-2.A3: 
+  * Acuerdo 2022-2.A2: Se reparten los incrementos mencionados anteriormente entre cada miembro del equipo para evitar conflictos a la hora de fusionar cambios.

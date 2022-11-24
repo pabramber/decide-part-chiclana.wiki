@@ -45,6 +45,8 @@ El último cambio es añadir las APIS, que podemos copiar de cualquier otro loca
 
 ![imagen](https://user-images.githubusercontent.com/99967600/203765031-56bb0c14-8c24-4ec0-950c-366d9eb57636.png)
 
+Por último, para especificar la versión de python añadimos `PYTHON_VERSION = '3.7.10'`.
+
 Con esto, ya habríamos configurado settings.py. Lo siguiente, será crear un build script:
 
 ![imagen](https://user-images.githubusercontent.com/99967600/203765751-b41e42c3-8234-4327-aaf8-f6eb93e66fc1.png)
@@ -59,5 +61,5 @@ Para asegurarnos de que el script es ejecutable realizamos:
 
 ![imagen](https://user-images.githubusercontent.com/99967600/203767155-78dabe8f-9afe-482b-8d96-a5db6ee2ab19.png)
 
-Por otro lado, para ejecutar la aplicación se usará, y deberemos añadir a requirements.txt, `gunicorn`.
+Por otro lado, para ejecutar la aplicación se usará, y deberemos añadir a requirements.txt, `gunicorn`. Con estos cambios ya podríamos hacer commit y pushear a remoto (en la rama deploy).
 

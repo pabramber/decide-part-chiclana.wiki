@@ -21,7 +21,11 @@
 
 ## Índice
 [1. Resumen ejecutivo](#1)  
-[2. Descripción del sistema](#2)  
+[2. Descripción del sistema](#2)
+[3. Visión global del proceso de desarrollo](#3) 
+[4. Entorno de desarrollo](#4) 
+[5. Ejercicio de propuesta de cambio](#5) 
+[6. Conclusiones y trabajo futuro](#6)   
 
 ### 1. Resumen ejecutivo <a name="1"></a>
 
@@ -50,3 +54,10 @@ Cambios realizados en el sistema:
 * Grupos en censo para filtrado y agrupar: Se crea una nueva vista donde se ven todos los votantes dentro del censo y además todos los filtros donde se podrán agrupar esos votantes de distintas maneras.
 * Importación de censo desde excel
 * Exportación de censo
+
+### 3. Visión global del proceso de desarrollo <a name="3"></a>
+### 4. Entorno de desarrollo <a name="4"></a>
+### 5. Ejercicio de propuesta de cambio <a name="5"></a>
+### 6. Conclusiones y trabajo futuro <a name="6"></a>
+
+

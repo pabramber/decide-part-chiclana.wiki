@@ -21,7 +21,7 @@ Por otra parte, tenemos que permitir el procesamiento de las peticiones de usuar
 
 ![imagen](https://user-images.githubusercontent.com/99967600/203760515-203a9b86-f586-44af-90ce-5237cd8fa546.png)
 
-Para la gestión de la base de datos, incluiremos una nueva dependencia al proyecto, `dj_database_url`, la cual, para que funcione con Django 2.0, debe de ser, como máximo, la versión 0.5.0, pues en la 1.0 es incompatible. Por tanto, una vez añadido a requirements.txt la línea `dj_database_url==0.5.0`, podemos configurar la parte de base de datos en nuestro settings.py. Lo primero antes de nada, importar dicha dependencia:
+Para la gestión de la base de datos, incluiremos una nueva dependencia al proyecto, `dj-database-url`, la cual, para que funcione con Django 2.0, debe de ser, como máximo, la versión 0.5.0, pues en la 1.0 es incompatible. Por tanto, una vez añadido a requirements.txt la línea `dj-database-url==0.5.0`, podemos configurar la parte de base de datos en nuestro settings.py. Lo primero antes de nada, importar dicha dependencia:
 
 ![imagen](https://user-images.githubusercontent.com/99967600/203761765-3b10c221-8842-4ed7-a241-d71dbd271fae.png)
 
@@ -93,5 +93,9 @@ Para la `SECRET_KEY` basta con darle a generar. También dejaremos que que se de
 
 ![imagen](https://user-images.githubusercontent.com/99967600/203775702-a39c3dfb-fe0d-4348-afb7-414431fdd0a8.png)
 
-Le damos a crear.
+Le damos a crear y nos muestra los logs desplegándose. Si todo ha salido bien, el resultado final es:
+
+![imagen](https://user-images.githubusercontent.com/99967600/203781585-850006c9-2407-4841-acfd-b26e372ebb98.png)
+
+A continuación, como ya se ha dicho anteriormente, eliminamos la linea que crea el administrador del build.sh, que, al haciendo push esta vez a deploy, se desplega de forma automática sin tener que hacer nada más.
 

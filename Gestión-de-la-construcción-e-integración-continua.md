@@ -44,7 +44,7 @@ La rama de cada miembro solicitará mediante pull-request su integración hacia 
 ### 5. Herramientas utilizadas <a name="5"></a>
 ## Codacy
 
-Con [codacy](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua), el grupo se asegurará de que la calidad del código de cada push se encuentre dentro del marco de aceptación que ha decidido y especificado en este [documento](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua).
+Con [codacy](https://app.codacy.com/gh/pabramber/decide-part-chiclana/dashboard?branch=master), el grupo se asegurará de que la calidad del código de cada push se encuentre dentro del marco de aceptación que ha decidido y especificado en este [documento](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua).
 
 
 

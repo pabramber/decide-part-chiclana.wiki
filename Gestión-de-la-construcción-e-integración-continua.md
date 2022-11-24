@@ -42,4 +42,14 @@ Ejemplo:
 
 La rama de cada miembro solicitará mediante pull-request su integración hacia la rama principal de su módulo, en este caso, decide-part-chiclana-3 correspondiente al módulo de Censo.
 ### 5. Herramientas utilizadas <a name="5"></a>
+## Codacy
+
+Con [codacy](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua), el grupo se asegurará de que la calidad del código de cada push se encuentre dentro del marco de aceptación que ha decidido y especificado en este [documento](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua).
+
+Aquí se muestra la configuración de los indicadores de código:
+
+En el README.md hemos incorporado los badges que provee codacy para reflejar el nivel de calidad del código generado.
+
+![image](https://user-images.githubusercontent.com/80700847/203788878-397aa7ac-ad4c-4ee3-b9ce-268b2ada20df.png)
+
 ### 6. Indicadores de calidad <a name="6"></a>

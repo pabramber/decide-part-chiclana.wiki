@@ -13,8 +13,9 @@ La persona encargada de realizar la característica pertinente tendrá que hacer
 
 
 ## Plantilla para los commits, pull requests
-<type>(<scope>): <title>
-<body>
-type: feat, fix, text
-scope: init, update, end
+`<type>(<scope>): <title>`<br>
+
+`<body>`<br>
+`type: feat, fix, text`<br>
+`scope: init, update, end`<br>
 

@@ -63,7 +63,7 @@ En el **README.md** hemos incorporado los badges que provee codacy para reflejar
 ## Render
 Es una plataforma encargada de realizar los despliegue.
 
-El milestone 3 del proyecto decide del subgrupo decide-part-chiclana, está desplegado [aquí](https://decide-part-chiclana.onrender.com/).
+El milestone 3 del proyecto decide del subgrupo decide-part-chiclana, está desplegado [aquí](https://decide-part-chiclana.onrender.com/admin).
 
 ### 6. Indicadores de calidad <a name="6"></a>
 * **Variables no utilizadas:**

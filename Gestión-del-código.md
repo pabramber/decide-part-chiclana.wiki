@@ -1,1 +1,12 @@
-TODO
+# Gestión del código
+## Gestión del código fuente
+La estructura del repositorio será la siguiente:
+* **Una rama master** en la cual está la versión estable de la aplicación y nadie podrá realizar commits directamente, solo lo tendrán permitidos los coordinadores de cada equipo haciendo una pull request desde las ramas grupales explicadas a continuación.
+* **Ramas grupales:** son ramificaciones que parten de master y nos sirve para dividirnos el trabajo en grupos de 6 miembros apoyando un desarrollo ágil y eficaz, las cuales se llamarán decide-part-chiclana-1, decide-part-chiclana-2, decide-part-chiclana-3.
+
+* **Ramas personales:** parten de la rama grupal dependiendo de a qué grupo pertenezca el desarrollador. Los cambios se harán en esta rama para posteriormente hacer un merge a la rama grupal y finalmente a master siempre y cuando esté sin fallos.
+
+La persona encargada de realizar la característica pertinente tendrá que hacer una solicitud mediante pull-request a su coordinador del subgrupo. Una vez esta persona, o aquellas encargada de comprobar los pull-request, hayan verificado dicha petición, el coordinador realizará el merge a la rama correspondiente a su subgrupo. Para master, habrá consenso entre los distintos coordinadores para ver quien realiza dichas mezclas.
+
+
+## Plantilla para los commits, pull requests

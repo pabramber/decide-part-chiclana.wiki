@@ -8,7 +8,7 @@
 
 ## Miembros del equipo
 | Miembro del equipo | Implicación |
-| --- | --- | --- |
+| --- | --- |
 | García de la Vega García, Francisco | N/A |
 | [Marín Saltó, Roger](https://github.com/RogerMarin8) | N/A |
 | López Diaz, Sergio | N/A |
@@ -37,6 +37,6 @@ Ortiz Pagador, Alejandro | HH | XX | YY | ZZ | II | _Descripción breve_
 
 ### 2. Integración con otros equipos <a name="2"></a>
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-* [decide-part-chiclana-1](https://github.com/pabramber/decide-part-chiclana): _breve descripción de la integración_ 
-* [decide-part-chiclana-2](https://github.com/pabramber/decide-part-chiclana): _breve descripción de la integración_ 
+* [decide-part-chiclana-1](https://github.com/pabramber/decide-part-chiclana): módulo de votación y cabina de votación
+* [decide-part-chiclana-2](https://github.com/pabramber/decide-part-chiclana): autenticación, post procesado y visualización
 

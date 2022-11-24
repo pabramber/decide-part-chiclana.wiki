@@ -11,3 +11,10 @@ Las etiquetas nos permiten añadir un mayor detalle visual a nuestras incidencia
 * **De estado**: aceptada, rechazada, en trámite o terminada.
 * **De prioridad**: alta (1 día), normal (3 días) o baja (7 días), siendo el número de días el tiempo que se espera para su resolución.
 * **De alcance**: se refiere al módulo o módulos afectados (los módulos son los propios de decide: autenticación, votación, censo...)
+
+# Procedimiento
+## Registro de incidencia
+En este proceso un miembro del equipo deberá crear una issue con el formato:
+"**fix/change: Título
+
+         cuerpo**

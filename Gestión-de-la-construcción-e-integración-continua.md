@@ -35,6 +35,9 @@ La descripción de las ramas del sistema se detalla [aquí](https://github.com/p
 **Merge de ramas**  
 Cada  miembro tendrá su rama personal y se harán pull-requests sobre la rama principal del módulo que tenga asignado.
 
+**Feat y Fix**
+Durante la semana, se permitirá desarrollo de nuevas funcionalidades (feat) y arreglo de errores (fix) de las ramas de los submódulos. Éstas se harán según lo descrito en la [Gestión del Código](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-del-c%C3%B3digo), creando nuevas ramas a partir de la principal del submódulo y generando los correspondientes pull-requests de cada rama.
+
 Ejemplo:
 
 * decide-part-chiclana/tree/decide-part-chiclana-3: decide-part-chiclana-3 es la rama principal de un módulo

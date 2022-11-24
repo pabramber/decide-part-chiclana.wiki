@@ -42,8 +42,7 @@ Ejemplo:
 
 La rama de cada miembro solicitará mediante pull-request su integración hacia la rama principal de su módulo, en este caso, decide-part-chiclana-3 correspondiente al módulo de Censo.
 
-**Feat y Fix**
-
+**Feat y Fix**  
 Durante la semana, se permitirá desarrollo de nuevas funcionalidades (feat) y arreglo de errores (fix) de las ramas de los submódulos. Éstas se harán según lo descrito en la [Gestión del Código](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-del-c%C3%B3digo), creando nuevas ramas a partir de la principal del submódulo y generando los correspondientes pull-requests de cada rama.
 
 ### 5. Herramientas utilizadas <a name="5"></a>

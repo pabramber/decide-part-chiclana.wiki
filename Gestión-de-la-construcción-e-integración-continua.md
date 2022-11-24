@@ -24,6 +24,9 @@ Como medida principal, las dependencias del proyecto se describirán en el fiche
 "Añadir"
 ### 2. Empaquetado <a name="2"></a>
 ### 3. Versionado <a name="3"></a>
+**X-BUILD.**
+* X: Número del mileston.
+
 ### 4. Proceso de integración utilizado <a name="4"></a>
 
 **Uso de ramas**  

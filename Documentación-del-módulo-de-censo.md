@@ -35,7 +35,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 García de la Vega García, Francisco | HH | XX | YY | ZZ | II | _Descripción breve_
 [Marín Saltó, Roger](https://github.com/RogerMarin8) | HH | XX | YY | ZZ | II | _Descripción breve_
-López Diaz, Sergio | HH | XX | YY | ZZ | II | _Descripción breve_ 
+[López Diaz, Sergio](https://github.com/serlopdia) | HH | XX | YY | ZZ | II | _Descripción breve_ 
 [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | HH | XX | YY | ZZ | II | _Descripción breve_
 Vidal Tevar, Gabriel | HH | XX | YY | ZZ | II | _Descripción breve_
 Ortiz Pagador, Alejandro | HH | XX | YY | ZZ | II | _Descripción breve_

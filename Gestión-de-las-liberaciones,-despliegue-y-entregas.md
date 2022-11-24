@@ -83,7 +83,9 @@ Una vez seleccionado, nos lleva a la página para completar el Web Service:
 
 ![imagen](https://user-images.githubusercontent.com/99967600/203774518-eaeedad7-b839-427d-8eb4-f8041153a04c.png)
 ![imagen](https://user-images.githubusercontent.com/99967600/203774629-67bdcf25-5230-4431-ab6f-95a95208083f.png)
-![imagen](https://user-images.githubusercontent.com/99967600/203774907-a23f24cf-2d9f-48a4-ad9e-b3017547ec45.png)
+![imagen](https://user-images.githubusercontent.com/99967600/203793530-23977785-f9eb-4e7d-bcf0-0225dc8c0029.png)
+
+Nota: --timeout 300 es necesario debido a que hacer el recuento toma considerablemente bastante tiempo.
 
 Al final de esta página vienen los ajustes avanzados, donde tendremos que especificar las variables que se usarán en el settings.py:
 

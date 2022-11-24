@@ -14,11 +14,11 @@
 | [Ramos Berciano, Pablo](https://github.com/pabramber) | Desarrollador y coordinador | N/A |
 
 ## Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 2
+* Total de reuniones: 5
 * Total de reuniones presenciales: 0
-* Total de reuniones online: 2
+* Total de reuniones online: 5
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones online: 2 horas
+* Total de tiempo empleado en reuniones online: 6 horas
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### Acta 2022-01

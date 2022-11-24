@@ -1,6 +1,9 @@
 # Gestión del código
 ## Gestión del código fuente
 La estructura del repositorio será la siguiente:
+![image](https://user-images.githubusercontent.com/38310034/203776073-8b1cc5b1-ea24-4c7c-9780-42ee6f2bfc54.png)
+
+
 * **Una rama master** en la cual está la versión estable de la aplicación y nadie podrá realizar commits directamente, solo lo tendrán permitidos los coordinadores de cada equipo haciendo una pull request desde las ramas grupales explicadas a continuación.
 * **Ramas grupales:** son ramificaciones que parten de master y nos sirve para dividirnos el trabajo en grupos de 6 miembros apoyando un desarrollo ágil y eficaz, las cuales se llamarán decide-part-chiclana-1, decide-part-chiclana-2, decide-part-chiclana-3.
 
@@ -10,3 +13,8 @@ La persona encargada de realizar la característica pertinente tendrá que hacer
 
 
 ## Plantilla para los commits, pull requests
+<type>(<scope>): <title>
+<body>
+type: feat, fix, text
+scope: init, update, end
+

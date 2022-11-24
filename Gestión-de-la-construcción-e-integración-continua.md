@@ -22,8 +22,10 @@ Para el módulo Census hecho por el subgrupo decide-part-chiclana-3, se ha tenid
 
 **Librerías externas**
 Hemos hecho uso de librerías de CSS para diferentes módulos, estos CSS se encuentran dentro de la carpeta static de cada módulo.
+   
+Para poder incluir dependencias en el requirements.txt e incluir CSS en la aplicación, se ha debido seguir una gestión de incidencias para ello.
+Tal y como se indica en la parte de [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-incidencias).
 
-"Añadir"
 ### 2. Empaquetado <a name="2"></a>
 ### 3. Versionado <a name="3"></a>
 **X-BUILD.**

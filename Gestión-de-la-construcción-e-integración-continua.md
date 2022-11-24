@@ -54,19 +54,27 @@ En el **README.md** hemos incorporado los badges que provee codacy para reflejar
 
 ## Render
 Es una plataforma encargada de realizar los despliegue.
-El milestone 3 del proyecto decide del subgrupo decide-part-chiclana, está desplegado [aquí](https://decide-dialga-m3.herokuapp.com/).
+
+El milestone 3 del proyecto decide del subgrupo decide-part-chiclana, está desplegado [aquí](https://decide-part-chiclana.onrender.com/).
+
 ### 6. Indicadores de calidad <a name="6"></a>
 * **Variables no utilizadas:**
 Las variables no utilizadas deben ser eliminadas del código fuente.
+
 * **Imports no utilizadas:**
 Las importaciones no utilizadas deben ser eliminadas del código fuente.
+
 * **Métodos no utilizados:**
 Los métodos no utilizados deben ser eliminados del código fuente.
+
 * **Líneas demasiado largas (<80):**
 Las líneas con una longitud mayor a 79 caracteres deben ser acortadas para estar dentro de este intervalo.
+
 * **hardcoded-default password:**
 Las contraseñas por defecto escritas en el código fuente deben ser eliminadas.
+
 * **Añadir espacio al block-comment (#_):**
 Añadir un espacio en blanco entre la almohadilla # y la primera letra del comentario.
+
 * **Hacer pruebas de nuevas funcionalidades:**
 Los nuevos incrementos funcionales deben tener al menos una prueba creada para obtener una buena cobertura de tests.

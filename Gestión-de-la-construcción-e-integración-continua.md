@@ -48,7 +48,7 @@ Con [codacy](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-con
 
 Aquí se muestra la configuración de los indicadores de código:
 
-En el README.md hemos incorporado los badges que provee codacy para reflejar el nivel de calidad del código generado.
+En el **README.md** hemos incorporado los badges que provee codacy para reflejar el nivel de calidad del código generado.
 
 ![image](https://user-images.githubusercontent.com/80700847/203788878-397aa7ac-ad4c-4ee3-b9ce-268b2ada20df.png)
 

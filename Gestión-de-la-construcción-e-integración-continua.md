@@ -46,7 +46,7 @@ La rama de cada miembro solicitará mediante pull-request su integración hacia 
 
 Con [codacy](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua), el grupo se asegurará de que la calidad del código de cada push se encuentre dentro del marco de aceptación que ha decidido y especificado en este [documento](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua).
 
-Aquí se muestra la configuración de los indicadores de código:
+
 
 En el **README.md** hemos incorporado los badges que provee codacy para reflejar el nivel de calidad del código generado.
 

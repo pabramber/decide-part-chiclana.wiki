@@ -8,8 +8,7 @@
 
 ## Miembros del equipo 
 * García de la Vega García, Francisco
-* 
-* [Marín Saltó, Roger] (https://github.com/RogerMarin8)
+* [Marín Saltó, Roger](https://github.com/RogerMarin8)
 * López Diaz, Sergio
 * [Vega Rodríguez, Álvaro](https://github.com/alvvegrod)
 * Vidal Tevar, Gabriel

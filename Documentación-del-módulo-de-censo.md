@@ -9,7 +9,7 @@
 ## Miembros del equipo
 | Miembro del equipo | Implicación |
 | --- | --- |
-| García de la Vega García, Francisco | N/A |
+| [García de la Vega García, Francisco](htpps://github.com/franciscogvg6) | N/A |
 | [Marín Saltó, Roger](https://github.com/RogerMarin8) | N/A |
 | López Diaz, Sergio | N/A |
 | [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | N/A |

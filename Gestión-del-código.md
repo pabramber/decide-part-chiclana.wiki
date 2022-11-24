@@ -21,3 +21,13 @@ La estructura del repositorio será la siguiente:
 * Scope: se indica si el commit es el primero de su tipo, si es una actualización o el cierre del mismo.
 * Title: Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos.
 * Body: Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender los cambios realizados.
+
+
+Además, deberán tenerse en cuenta las siete reglas a la hora de redactar un commit de git:
+* Separa el título del cuerpo por una línea en blanco
+* Limita el título a 50 caracteres
+* Capitaliza el título
+* No termina el título con un punto
+* Utiliza el modo imperativo en el título
+* Limita el cuerpo a 72 caracteres
+* Utiliza el cuerpo para explicar qué y por qué vs cómo

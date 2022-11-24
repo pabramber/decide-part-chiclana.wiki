@@ -21,10 +21,10 @@
 
 ## Índice
 [1. Resumen ejecutivo](#1)  
-[2. Descripción del sistema](#2)
-[3. Visión global del proceso de desarrollo](#3) 
-[4. Entorno de desarrollo](#4) 
-[5. Ejercicio de propuesta de cambio](#5) 
+[2. Descripción del sistema](#2)  
+[3. Visión global del proceso de desarrollo](#3)   
+[4. Entorno de desarrollo](#4)  
+[5. Ejercicio de propuesta de cambio](#5)  
 [6. Conclusiones y trabajo futuro](#6)   
 
 ### 1. Resumen ejecutivo <a name="1"></a>

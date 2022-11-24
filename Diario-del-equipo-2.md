@@ -37,8 +37,16 @@ Acta correspondiente a la segunda reunión, online, dónde nos repartimos los di
   * Acuerdo 2022-2.A2: Se reparten los incrementos mencionados anteriormente entre cada miembro del equipo para evitar conflictos a la hora de fusionar cambios.
 
 ### Acta 2022-03
-Acta correspondiente a la tercera reunión, online, dónde resolvemos las dudas indicadas por cada miembro a la hora del desarrollo.(https://github.com/EGCETSII/decide/blob/master/doc/issues.md).
+Acta correspondiente a la tercera reunión, online, dónde resolvemos las dudas indicadas por cada miembro a la hora del desarrollo.
 * Asistentes: Gallardo Roco, Raúl; Gómez Arias, Nuria; Ortiz Guerra, Juan Antonio; Páez Páez, Jesús; Piñero Calera, Borja; Ramos Berciano, Pablo
 * Acuerdos tomados:
-  * Acuerdo 2022-2.A3: 
-  * Acuerdo 2022-2.A2: Se reparten los incrementos mencionados anteriormente entre cada miembro del equipo para evitar conflictos a la hora de fusionar cambios.
+  * Acuerdo 2022-3.A1: Se solucionan fallos en los tests de la autenticación de usuarios.
+  * Acuerdo 2022-3.A2: Solventamos dudas en cuanto a la tecnología de Django versión 2 debido a su obsolescencia.
+
+### Acta 2022-05
+Acta correspondiente a la quinta reunión, online, dónde el coordinador nos comunica decisiones vitales en el proyecto tomadas con el resto de coordinadores de grupos de decide-part-chiclana.
+* Asistentes: Gallardo Roco, Raúl; Gómez Arias, Nuria; Ortiz Guerra, Juan Antonio; Páez Páez, Jesús; Piñero Calera, Borja; Ramos Berciano, Pablo
+* Acuerdos tomados:
+  * Acuerdo 2022-5.A1: Se comunican los apartados de la documentación a realizar por cada integrante de nuestro grupo.
+  * Acuerdo 2022-5.A2: Nos indica la hora asignada por el profesor de la asignatura de EGC para la defensa del milestone 2.
+  * Acuerdo 2022-5.A3: Preparamos el seguimiento del milestone 2 para la revisión del tutor.

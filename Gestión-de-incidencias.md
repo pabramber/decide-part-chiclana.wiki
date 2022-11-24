@@ -15,6 +15,6 @@ Las etiquetas nos permiten añadir un mayor detalle visual a nuestras incidencia
 # Procedimiento
 ## Registro de incidencia
 En este proceso un miembro del equipo deberá crear una issue con el formato:
-"**fix/change: Título
+**fix/change: Título
 
          cuerpo**

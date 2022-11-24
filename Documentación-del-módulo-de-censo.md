@@ -11,7 +11,7 @@
 | --- | --- |
 | [García de la Vega García, Francisco](https://github.com/franciscogvg6) | N/A |
 | [Marín Saltó, Roger](https://github.com/RogerMarin8) | N/A |
-| López Diaz, Sergio | N/A |
+| [López Diaz, Sergio](https://github.com/serlopdia) | N/A |
 | [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | N/A |
 | Vidal Tevar, Gabriel | N/A |
 | Ortiz Pagador, Alejandro | N/A |

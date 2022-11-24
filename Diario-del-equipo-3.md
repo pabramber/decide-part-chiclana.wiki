@@ -9,7 +9,7 @@
 ## Miembros del equipo
 | Miembro del equipo | Desempeño | Ponderación |
 | --- | --- | --- |
-| García de la Vega García, Francisco | Desarrollador | N/A |
+| [García de la Vega García, Francisco](https://github.com/franciscogvg6) | Desarrollador | N/A |
 | [Marín Saltó, Roger](https://github.com/RogerMarin8) | Desarrollador | N/A |
 | López Diaz, Sergio | Desarrollador | N/A |
 | [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | Desarrollador y coordinador | N/A |

@@ -44,6 +44,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [decide-part-chiclana-3](https://github.com/pabramber/decide-part-chiclana): _breve descripción de la integración_ 
 
 ### 3. Resumen ejecutivo <a name="3"></a>
+El subgrupo correspondiente a decide-part-chiclana-1 ha realizado un trabajo organizado sobre los módulos de votación y cabina. Como resultado se han creado nuevos tipos de votaciones (binarias, de puntuación, por preferencia, de múltiples preguntas) y funcionalidades interesantes como una fecha automática de fin de votación, envío de emails tras realizar un voto, listado de votaciones abiertas al usuario... Estas funcionalidades han sido debidamente integradas con las de otros subgrupos, que trabajaron en módulos interrelacionados como postprocesado, visualización y censo.
 
 
 ### 4. Descripción del sistema <a name="4"></a>
@@ -59,3 +60,8 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 
 
 ### 8. Conclusiones y trabajo futuro <a name="8"></a>
+A modo de conclusión, podemos destacar el inmenso aprendizaje adquirido a la hora de afrontar no solo un sistema heredado, como el que se nos presenta, sino también la facilidad del trabajo en equipo en este tipo de entornos gracias a la disponibilidad de útiles herramientas que nos permiten mantener una ágil comunicación, una integración continua cómoda y eficiente así como diversas formas de despligue de la aplicación.
+
+Nuestra propuesta de cambio para años futuros consiste en un nuevo tipo de votación que no hemos podido abordar debido a la falta de tiempo, en gran medida a causa del adelanto de la evaluación de enero a diciembre. Este nuevo tipo de votación recibe el nombre de **votación libre** y consiste en la creación de una votación en la que los distintos usuarios pueden participar activamente incorporando nuevas posibilidades.
+
+Por ejemplo, en una votación cuya pregunta fuera **¿Cuál es tu mascota favorita?** inicialmente podríamos ofrecer tres opciones: perro, gato o hámster. 

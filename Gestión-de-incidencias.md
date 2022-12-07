@@ -17,6 +17,7 @@ Las etiquetas nos permiten añadir un mayor detalle visual a nuestras incidencia
 - En este proceso un miembro del equipo deberá crear una issue con el formato:
 **fix/change: Título** en su cabecera, además de un cuerpo en el que se explique claramente la incidencia.
 - Adicionalmente, y si la incidencia se trata de un error, en el cuerpo se explicaría una guía paso a paso para reproducir el error, con objeto de facilitar al desarrollador su futura resolución.
+- Además, se deben establecer las primeras etiquetas (estado 'aceptada', alcance y prioridad).
 
 ## Resolución de incidencia
 - Este proceso es la continuación del anterior y será realizado por otro miembro del equipo diferente al que realizó el registro.

@@ -64,4 +64,10 @@ A modo de conclusión, podemos destacar el inmenso aprendizaje adquirido a la ho
 
 Nuestra propuesta de cambio para años futuros consiste en un nuevo tipo de votación que no hemos podido abordar debido a la falta de tiempo, en gran medida a causa del adelanto de la evaluación de enero a diciembre. Este nuevo tipo de votación recibe el nombre de **votación libre** y consiste en la creación de una votación en la que los distintos usuarios pueden participar activamente incorporando nuevas posibilidades.
 
-Por ejemplo, en una votación cuya pregunta fuera **¿Cuál es tu mascota favorita?** inicialmente podríamos ofrecer tres opciones: perro, gato o hámster. 
+Por ejemplo, en una votación cuya pregunta fuera **¿Cuál es tu mascota favorita?**, inicialmente podríamos ofrecer tres opciones: perro, gato o hámster. En este nuevo tipo de votación tendríamos una cuarta opción, en la que el usuario podría añadir una nueva opción (ejemplo: conejo), de tal forma que al siguiente usuario que participara en la votación le aparecerían las cuatro alternativas descritas, además de la posibilidad de añadir una nueva.
+
+Estas votaciones fomentarían en gran medida la participación, la innovación y la creatividad de los usuarios, además de ofrecer datos de lo más interesantes. Sin embargo, plantea algunas dificultades que complican su implementación:
+* Los usuarios podrían escribir cualquier cadena de texto, por lo que habría que llevar un control de términos no permitidos o válidos.
+* El esquema actual de decide implica que una misma pregunta pueda ser usada por varias votaciones. Pero este tipo de votación requiere que cada pregunta sea utilizada por una única votación para no ensuciar el registro de opciones. Habría que plantear un nuevo esquema.
+
+Sin embargo, todas estas complicaciones no crean más que un mundo de ingeniosas ideas y posibilidades que esperamos puedan ser navegadas en un futuro próximo de esta asignatura.

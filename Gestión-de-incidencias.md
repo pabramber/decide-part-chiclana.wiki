@@ -17,14 +17,14 @@ Las etiquetas nos permiten añadir un mayor detalle visual a nuestras incidencia
 - En este proceso un miembro del equipo deberá crear una issue con el formato:
 **fix/change: Título** en su cabecera, además de un cuerpo en el que se explique claramente la incidencia.
 - Adicionalmente, y si la incidencia se trata de un error, en el cuerpo se explicaría una guía paso a paso para reproducir el error, con objeto de facilitar al desarrollador su futura resolución.
-- Además, se deben establecer las primeras etiquetas (estado 'aceptada', alcance y prioridad).
+- Además, se deben establecer las primeras etiquetas (alcance y prioridad).
 
 ## Resolución de incidencia
 - Este proceso es la continuación del anterior y será realizado por otro miembro del equipo diferente al que realizó el registro.
-- El primer paso será la auto-asignación de la issue al desarrollador y el cambio de etiqueta de la issue de **aceptada** a **en trámite**.
+- El primer paso será la auto-asignación de la issue al desarrollador y la adición de la etiqueta **aceptada**. En cuanto el desarrollador comience a tramitar su resolución deberá cambiar el estado de **aceptada** por **en trámite**.
 - A continuación, el desarrollador deberá resolver la issue. Pueden ocurrir dos situaciones:
    * Resuelve exitosamente la issue. Entonces debe proceder a sustituir la etiqueda de estado por **terminada** y cerrar la issue.
-   * No es capaz de hallar su resolución. Entonces sustituye la etiqueta de estado por **cancelada** y otro desarrollador deberá iniciar de nuevo el proceso de resolución.
+   * No es capaz de hallar su resolución. Entonces sustituye la etiqueta de estado por **cancelada**, lo que dará posibilidad a otro desarrollador para continuar con el proceso de resolución.
 
 ****Nota aclarativa:**** es válido que un mismo desarrollador registre y resuelva una misma incidencia, aunque la gestión de incidencias aboga por la cooperación en la gestión de estas.
 

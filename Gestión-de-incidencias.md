@@ -26,3 +26,9 @@ Las etiquetas nos permiten añadir un mayor detalle visual a nuestras incidencia
    * Resuelve exitosamente la issue. Entonces debe proceder a sustituir la etiqueda de estado por **terminada** y cerrar la issue.
    * No es capaz de hallar su resolución. Entonces sustituye la etiqueta de estado por **cancelada** y otro desarrollador deberá iniciar de nuevo el proceso de resolución.
 
+****Nota aclarativa:**** es válido que un mismo desarrollador registre y resuelva una misma incidencia, aunque la gestión de incidencias aboga por la cooperación en la gestión de estas.
+
+
+
+
+

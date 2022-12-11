@@ -70,6 +70,36 @@ Con decide-part-chiclana-1 hemos llevado a cabo una evolución del proyecto Deci
 2. **Guardado de votación en un archivo del sistema.** Una vez que se ha hecho el recuento de una votación, es posible generar un archivo que se guardará en el servidor con los datos de ésta desde el panel de administración de las votaciones. Además, en la vista de cada votación se ha añadido la posibilidad de que abra este fichero en una ventana nueva del navegador y así poder descargarla.  
 
 ### 5. Visión global del proceso de desarrollo <a name="5"></a>
+Para desarrollar el proyecto, a nivel interno del subequipo de decide-part-chiclana-1, lo primero que hicimos fue repartir las 6 primeras funcionalidades de manera aleatoria con la herramienta de sorteos online https://echaloasuerte.com/. Tomamos esta decisión porque ningún miembro tenía especial interés en hacer una funcionalidad concreta, ya que ninguno teníamos demasiados conocimientos sobre Django e íbamos un poco a ciegas. Además, nos ahorraba posibles disputas. Las siguientes funcionalidades se las autoasignaba cada uno a medida que se iban ocurriendo.  
+
+Una vez que cada miembro tenía claro cuál era su parte a desarrollar, se ha trabajado de manera colaborativa, de modo que hemos intercambiado ideas y conocimientos para facilitar el trabajo de los demás, y, en caso de que algún miembro tuviera problemas con su parte, ser ayudado por el resto para seguir avanzando hacia el objetivo común.  
+
+Para trabajar de manera conjunta, hemos usado las siguientes herramientas:
+* **WhatsApp:** Mediante un grupo formado por todos los integrantes del equipo, se he llevado a cabo el seguimiento y control del proyecto.  
+* **Discord:** A través de un servidor de esta herramienta, hemos realizado una serie de llamadas para solucionar las incidencias que nos han surgido durante el desarrollo del proyecto, consultar dudas al resto del equipo o intercambiar cualquier información relacionada con el proyecto.  
+
+A nivel general de decide-part-chiclana, nos hemos comunicado de igual manera a través de otro grupo de WhatsApp, con algunos representantes de cada subequipo, para propuestas y consultas breves y seguimiento y control general del proyecto y del mismo servidor de Discord para reuniones en las que podían participar todos los integrantes. Así hemos evitado conflictos o desacuerdos debidos a problemas de comunicación.  
+
+La decisión de no estar todos presentes en el grupo general de Whatsapp fue tomada para reducir el volumen de mensajes y así evitar divagar. Los representantes de cada grupo hacían de enlace entre cada parte. Los representantes de decide-part-chiclana-1 han sido Juan García Oliva y Alberto Benítez Morales, elegidos por iniciativa propia y respaldados por los demás miembros.  
+
+Además de emplear las herramientas hasta ahora nombradas, también hemos trabajado con:
+* **GitHub Actions:** Para la integración continua (ver sección Gestión de la construcción e integración continua).
+* **Codacy:** Para la gestión de la calidad. 
+* **Docker:** Para el despliegue de contenedores.
+* **Vagrant:** Para el despliegue en máquina virtuales.
+
+Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y cómo hemos abordado todo el ciclo hasta tener ese cambio en producción:
+
+El cambio en cuestión es el de la creación de Votaciones para preguntas de “Sí” o “No”.
+
+1. Lo primero es asignar esta tarea a un miembro del equipo, y para ello se echa a suertes como se explicó anteriormente o se autoasigna si no es una de las funcionalidades pensadas inicialmente.
+2. Una vez que está asignada a un miembro, se crea una issue en el tablero de GitHub de github de nuestro grupo (decide-part-chiclana-1), la persona a la que está asignada, y, opcionalmente, una descripción de dicha tarea.
+3. A continuación, se desarrolla dicha tarea y pasa a la parte de “In progress”.
+4. Una vez desarrollada esta tarea, se realiza un commit con el formato acordado (ver sección “Gestión del código fuente”).
+5. Después, se hace push a la rama correspondiente (la del miembro que ha desarrollado la funcionalidad) y se pasa esta issue a “Done”.
+6. A continuación, se hace una pull request a la rama de “decide-part-chiclana-1” que puede aceptar tanto el autor de dicha pull request como cualquier otro miembro del equipo si así lo solicita el primero.
+7. Por último, una vez que hay varias issues en “Done”, se hace una pull request a la rama “master”, que de igual manera que en paso anterior, la puede aceptar tanto un miembro de decide-part-chiclana-1 como cualquier otro de decide-part-chiclana-2 o decide-part-chiclana-3 si así se solicita.
+
 
 
 ### 6. Entorno de desarrollo <a name="6"></a>

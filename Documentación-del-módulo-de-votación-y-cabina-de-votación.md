@@ -124,7 +124,8 @@ Las versiones usadas han sido las marcadas en el fichero requirements.txt, que s
 * django-crontab
 
 Para la preparación del entorno debemos usar el archivo requirements,txt con el sigueinte comando:
-* pip install -r requirements.txt
+
+    pip install -r requirements.txt
 
 ### 7. Ejercicio de propuesta de cambio <a name="7"></a>
 

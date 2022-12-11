@@ -103,7 +103,28 @@ El cambio en cuestión es el de la creación de Votaciones para preguntas de “
 
 
 ### 6. Entorno de desarrollo <a name="6"></a>
+El desarrollo del proyecto se ha realizado en un  entorno virtual "Pyenv". Todos los integrantes del equipo han usado el mismo método.
+Las versiones usadas han sido las marcadas en el fichero requirements.txt, que son las siguientes:
+* Django 2.0
+* pycryptodome 3.6.6
+* djangorestframework 3.7.7
+* django-cors-headers 2.1.0
+* requests 2.18.4
+* django-filter 1.1.0
+* psycopg2 2.8.4
+* django-rest-swagger 2.2.0
+* coverage 4.5.2
+* django-nose 1.4.6
+* jsonnet 0.12.1
+* selenium
+* social-auth-app-django
+* django-import-export 2.0
+* tablib 3.1
+* django-allauth
+* django-crontab
 
+Para la preparación del entorno debemos usar el archivo requirements,txt con el sigueinte comando:
+* pip install -r requirements.txt
 
 ### 7. Ejercicio de propuesta de cambio <a name="7"></a>
 

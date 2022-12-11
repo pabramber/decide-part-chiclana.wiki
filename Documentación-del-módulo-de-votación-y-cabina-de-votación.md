@@ -46,9 +46,28 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ### 3. Resumen ejecutivo <a name="3"></a>
 El subgrupo correspondiente a decide-part-chiclana-1 ha realizado un trabajo organizado sobre los módulos de votación y cabina. Como resultado se han creado nuevos tipos de votaciones (binarias, de puntuación, por preferencia, de múltiples preguntas) y funcionalidades interesantes como una fecha automática de fin de votación, envío de emails tras realizar un voto, listado de votaciones abiertas al usuario... Estas funcionalidades han sido debidamente integradas con las de otros subgrupos, que trabajaron en módulos interrelacionados como postprocesado, visualización y censo.
 
-
 ### 4. Descripción del sistema <a name="4"></a>
+Decide es una plataforma de voto electrónico seguro, que cumple una serie de garantías básicas, como la anonimidad y el secreto del voto. Está formado por varios módulos o subsistemas independientes conectados mediante API, simplificando los problemas y permitiendo la extensión en cualquier tecnología. Además, es un sistema de software libre con el código en GitHub (https://github.com/pabramber/decide-part-chiclana).
 
+Cada subsistema se encarga de una tarea concreta en el sistema de voto, aunque puede haber tareas que impliquen la coordinación entre dos o más subsistemas. Estos subsistemas son:
+* **Base:** Es el encargado de las funcionalidades comunes, teniendo un comportamiento similar al de una librería.
+* **Autenticación:** Es el encargado de autenticar a los votantes, de manera que no vote más de una vez o de que el votante puede votar en esa votación.
+* **Censo:** Es el encargado de controlar quién puede votar y quién no y quien lo ha hecho o no. Está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
+* **Votación:** Es el encargado de definir las preguntas y sus opciones.
+* **Cabina de votación:** Es el encargado de la interfaz para votar, permitiendo al votante votar de la forma más sencilla posible.
+* **Almacenamiento de votos:** Es el encargado de almacenar los votos cifrados en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto porque el voto estará cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no.
+* **Recuento:** Es el encargado de la parte criptográfica de una votación, de forma que no se pueda saber qué ha votado cada uno.
+* **Post-procesado:** Es el encargado de traducir los datos tras el recuento a un resultado coherente con la votación.
+* **Visualización de resultados:** Es el encargado de traducir los datos tras el post procesado a información más entendible.
+
+A continuación, se muestra un esquema con la relación simplificada de cada subsistema: 
+ 
+![esquema subsistemas ](https://github.com/pabramber/decide-part-chiclana/blob/master/resources/modulos.PNG)
+
+### Cambios desarrollados para el proyecto:  
+Con decide-part-chiclana-1 hemos llevado a cabo una evolución del proyecto Decide descrito anteriormente. Los cambios han sido realizados en los módulos de Votación y Cabina de votación, desarrollando las siguientes funcionalidades:  
+1. **Votaciones para preguntas de “Sí” o “No”.** Mediante un menú desplegable en el panel de administración de las preguntas, es posible seleccionar este tipo de preguntas, de modo que se inserten automáticamente las opciones de “Sí” y “No”, y lo único que haya que rellenar sea la pregunta. Esta funcionalidad también controla que, en el caso de que se añadan otras opciones diferentes a “Sí” o “No”, éstas no se guarden.  
+2. **Guardado de votación en un archivo del sistema.** Una vez que se ha hecho el recuento de una votación, es posible generar un archivo que se guardará en el servidor con los datos de ésta desde el panel de administración de las votaciones. Además, en la vista de cada votación se ha añadido la posibilidad de que abra este fichero en una ventana nueva del navegador y así poder descargarla.  
 
 ### 5. Visión global del proceso de desarrollo <a name="5"></a>
 

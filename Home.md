@@ -14,7 +14,6 @@ Se acordó llevar conjuntamente los siguientes conceptos:
 3. [Gestión de la construcción e integración continua](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
 4. [Gestión de las liberaciones, despliegue y entregas](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-las-liberaciones,-despliegue-y-entregas)
 
-De igual forma, se ha llevado un [Diario de equipo de coordinadores](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-de-equipo-de-coordinadores) en la que se recogen las cómo se han tomado las decisiones comunes de los equipos y de los propios coordinadores.
 ## Documentación individual
 La documentación de cada grupo la podrá encontrar en la siguiente lista:
 * [Documentación del módulo de votación y cabina de votación](https://github.com/pabramber/decide-part-chiclana/wiki/Documentaci%C3%B3n-del-m%C3%B3dulo-de-votaci%C3%B3n-y-cabina-de-votaci%C3%B3n) - [Diario del equipo 1](https://github.com/pabramber/decide-part-chiclana/wiki/Diario-del-equipo-1)

@@ -126,13 +126,16 @@ Las herramientas usadas han sido:
 
 
 ## Gestión de incidencias<a name="id7">
-</a>Texto del segundo apartado
+La gestión de incidencias se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-incidencias)
+
 ## Gestión del código fuente<a name="id8">
-</a>Texto del segundo apartado
+La gestión del código fuente se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión del código fuente](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-del-código)
+
 ## Gestión de la construcción e integración continua<a name="id9">
-</a>Texto del segundo apartado
+La gestión de la construcción e integración continua se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión de la construcción e integración continua](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-la-construcción-e-integración-continua)
+
 ## Gestión de liberaciones, despliegue y entregas<a name="id10">
-</a>Texto del segundo apartado
+La gestión de de liberaciones, despliegue y entregas se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión de liberaciones, despliegue y entregas](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-las-liberaciones,-despliegue-y-entregas)
 ## Ejercicio de propuesta de cambio<a name="id11">
 </a>Texto del segundo apartado
 ## Conclusiones y trabajo futuro<a name="id12">
@@ -152,15 +155,3 @@ Una buena relación interna de los miembros del equipo y externa con los demás 
 
 Como trabajo futuro dentro de nuestro subgrupo de visualización, nos gustaría implementar el maquetado completo de la web, así como el desarrollo de una aplicación móvil que pueda acercar la toma de decisiones, votaciones, en definitiva, la democracia, a las personas, para que así consigamos un mundo más ecuánime y cooperativo.
 
-
-## Gestión de incidencias<a name="id7">
-La gestión de incidencias se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-incidencias)
-
-## Gestión del código fuente<a name="id8">
-La gestión del código fuente se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión del código fuente](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-del-código)
-
-## Gestión de la construcción e integración continua<a name="id9">
-La gestión de la construcción e integración continua se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión de la construcción e integración continua](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-la-construcción-e-integración-continua)
-
-## Gestión de liberaciones, despliegue y entregas<a name="id10">
-La gestión de de liberaciones, despliegue y entregas se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión de liberaciones, despliegue y entregas](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-las-liberaciones,-despliegue-y-entregas)

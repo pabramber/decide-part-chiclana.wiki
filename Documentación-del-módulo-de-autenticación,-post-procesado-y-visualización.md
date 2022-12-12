@@ -33,6 +33,17 @@
 | Piñero Calera, Borja      | -           | 33            | 969          | -     | -      | -          |
 | Ramos Berciano, Pablo     | -           | 31            | 389          | -     | -      | -          |
 | TOTAL                     | -           | 151           | 2898         | -     | -      | -          |
+
+### 2.1.- Evidencias de los indicadores
+A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
+
+#### 2.1.1.- Cálculo de LoC
+Para obtener el número exacto de LoC se ha ejecutado el comando git fame, el cual muestra una lista que sigue el siguiente formato:
+
+<p>Active files: AA</p>
+<p>Active lines: BB</p>
+Se muestra a continucación una tabla con el nombre de cada usuario y el número de líneas de codigo, de commits y de ficheros modificados; así como una distribución en tanto por cien de los mismos.
+
 ## Integración con otros equipos<a name="id3">
 </a>Se ha decidido integrarse conjuntamente todos los equipos que conforman decide-part-chiclana. La integración entre los equipos es mediante un repositorio común denominado [decide-part-chiclana](https://github.com/pabramber/decide-part-chiclana.git). Está integración se ha hecho posible gracias a los coordinadores de cada grupo que han tenido reuniones periódicas para establecer y coordinar correctamente el repositorio.
 

@@ -57,12 +57,18 @@ Las herramientas usadas han sido:
 * WSL: como tecnología de virtualización de Ubuntu
 * Git: como gestor del código
 * GitHub: como gestor del código en remoto
+* GitHub Actions: como herramienta para la integración continua
+* Coverage: como herramienta de análisis de covertura de tests
+* Codacy: como herramienta de inspección de código
 * Visual Studio Code: como IDE
 * Pip: como gestor de paquetes Python
 * Postgres: como base de datos
 * Locust: como entorno de desarrollo de tests de carga
 * Selenium: como entorno de desarrollo de tests de vistas
 * Selenium IDE: como extensión para grabar los pasos de los tests de vistas
+* Docker: como herramienta de despligue en contenedores
+* Vagrant: como gestor de máquinas virtuales para desplegar el proyecto
+* Ansible: como aprovisionador de software para las máquinas virtuales que despliegan el proyecto
 
 ## Gestión de incidencias<a name="id7">
 </a>Texto del segundo apartado

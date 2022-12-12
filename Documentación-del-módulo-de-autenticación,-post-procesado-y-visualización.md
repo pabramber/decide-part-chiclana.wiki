@@ -26,12 +26,12 @@
 ## Indicadores del proyecto<a name="id2">
 | Miembro del equipo        | Horas       | Commits       | LoC          | Tests | Issues | Incremento |
 |---------------------------|-------------|---------------|--------------|-------|--------|------------|
-| Gallardo Roco, Raúl       | -           | -             | -            | -     | -      | -          |
-| Gómez Arias, Nuria        | -           | -             | -            | -     | -      | -          |
-| Ortiz Guerra, Juan Antonio| -           | -             | -            | -     | -      | -          |
-| Páez Páez, Jesús          | -           | -             | -            | -     | -      | -          |
-| Piñero Calera, Borja      | -           | -             | -            | -     | -      | -          |
-| Ramos Berciano, Pablo     | -           | -             | -            | -     | -      | -          |
+| Gallardo Roco, Raúl       | -           | 20            | 413          | -     | -      | -          |
+| Gómez Arias, Nuria        | -           | 19            | 344          | -     | -      | -          |
+| Ortiz Guerra, Juan Antonio| -           | 27            | 419          | -     | -      | -          |
+| Páez Páez, Jesús          | -           | 21            | 364          | -     | -      | -          |
+| Piñero Calera, Borja      | -           | 33            | 969          | -     | -      | -          |
+| Ramos Berciano, Pablo     | -           | 31            | 389          | -     | -      | -          |
 ## Integración con otros equipos<a name="id3">
 </a>Texto del segundo apartado
 ## Descripción del sistema<a name="id4">

@@ -137,7 +137,7 @@ La gestión de la construcción e integración continua se realizó entre los mi
 ## Gestión de liberaciones, despliegue y entregas<a name="id10">
 La gestión de de liberaciones, despliegue y entregas se realizó entre los miembros de decide-part-chiclana. Enlace a la información: [Gestión de liberaciones, despliegue y entregas](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-las-liberaciones,-despliegue-y-entregas)
 ## Ejercicio de propuesta de cambio<a name="id11">
-</a>Proponer un cambio en decide-part-chiclana implica crear una issue de tipo change como viene definido en [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-incidencias). A modo de ejemplo tenemos esta issue: Issue 154(https://github.com/pabramber/decide-part-chiclana/issues/154)
+</a>Proponer un cambio en decide-part-chiclana implica crear una issue de tipo change como viene definido en [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-incidencias). A modo de ejemplo tenemos esta issue: [Issue 154](https://github.com/pabramber/decide-part-chiclana/issues/154)
 
 ## Conclusiones y trabajo futuro<a name="id12">
 </a></a>El proyecto decide ha sido la primera aproximación real que hemos tenido para enfrentarnos a la tarea de evolucionar código fuente heredado, en un lenguaje de programación desconocido para la mayoría de los miembros del equipo y empleando metodología de trabajo novedosa, como son los entornos virtuales de desarrollo.

@@ -106,9 +106,13 @@ El cambio en cuestión es el de la creación de Votaciones para preguntas de “
 
 ### 6. Entorno de desarrollo <a name="6"></a>
 El desarrollo del proyecto se ha realizado en un  entorno virtual "Pyenv", método que han usado todos los miembros del equipo. Para la creación del espacio virtual se debe ejecutar la siguiente linea en consola:
+
     Python3 -m venv nombreEntorno
+
 Una vez ya se ha creado el entorno se activa de la sigueinte forma:
+
     source nombreEntorno/bin/activate
+
 Una vez hecho esto ya tenemos el entorno listo.
 Tras este primer paso se realiza la instalación de los requisitos del proyecto.Las versiones usadas han sido las marcadas en el fichero requirements.txt, que son las siguientes:
 * Django 2.0

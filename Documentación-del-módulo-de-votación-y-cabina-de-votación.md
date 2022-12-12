@@ -137,6 +137,8 @@ Para la preparación del entorno debemos usar el archivo requirements,txt con el
 
     pip install -r requirements.txt
 
+Una vez hecho todo esto el entorno esta listo para trabajar.
+
 ### 7. Ejercicio de propuesta de cambio <a name="7"></a>
 
 

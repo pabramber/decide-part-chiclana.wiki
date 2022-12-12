@@ -32,6 +32,17 @@
 | Páez Páez, Jesús          | -           | 21            | 364          | -     | -      | -          |
 | Piñero Calera, Borja      | -           | 33            | 969          | -     | -      | -          |
 | Ramos Berciano, Pablo     | -           | 31            | 389          | -     | -      | -          |
+
+### 2.1.- Evidencias de los indicadores
+A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
+
+#### 2.1.1.- Cálculo de LoC
+Para obtener el número exacto de LoC se ha ejecutado el comando git fame, el cual muestra una lista que sigue el siguiente formato:
+
+<p>Active files: AA</p>
+<p>Active lines: BB</p>
+Se muestra a continucación una tabla con el nombre de cada usuario y el número de líneas de codigo, de commits y de ficheros modificados; así como una distribución en tanto por cien de los mismos.
+
 ## Integración con otros equipos<a name="id3">
 </a>Texto del segundo apartado
 ## Descripción del sistema<a name="id4">

@@ -29,7 +29,7 @@
 | Gallardo Roco, Raúl       | -           | 20            | 413          | -     | -      | -          |
 | Gómez Arias, Nuria        | -           | 19            | 344          | -     | -      | -          |
 | Ortiz Guerra, Juan Antonio| 47           | 27            | 419          | 12     | 0      | Realizada Api de Usuarios, con todos los métodos CRUD del mismo.          |
-| Páez Páez, Jesús          | -           | 21            | 364          | -     | -      | -          |
+| Páez Páez, Jesús          | 41          | 21            | 364          | 6     | 0      | Implementados 3 métodos de postprocesado y 2 gráficas para la visualización de votos          |
 | Piñero Calera, Borja      | 50           | 33            | 969          | 10     | 1      | Vistas de registro y login, sistema de comprobacion de contraseñas, vista principal de usuario con votaciones activas          |
 | Ramos Berciano, Pablo     | 63           | 31            | 389          | 2     | 2      | Funciones de postpresado DHONDT y DROOP, añadido de gráficas nuevas y configuración del repositorio (actions, render, etc)          |
 | TOTAL                     | -           | 151           | 2898         | -     | -      | -          |

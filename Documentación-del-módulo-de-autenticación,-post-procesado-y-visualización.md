@@ -24,63 +24,60 @@
 </a>Los nuevas funcionalidades que hemos decido implementar hacen que el sistema sea más  funcional a las necesidades de las personas, ya que hemos empleados distintos algoritmos de procesado para los recuentos de votos, autenticación con usuario y redes sociales, una api de usuarios, una página principal para mejorar la visualización y accesibilidad de la aplicación, vistas de registro y login además de gráficas para la correcta visualización de votos electorales.
 
 ## Indicadores del proyecto<a name="id2">
-| Miembro del equipo        | Horas       | Commits       | LoC          | Tests | Issues | Incremento |
-|---------------------------|-------------|---------------|--------------|-------|--------|------------|
-| Gallardo Roco, Raúl       | -           | 20            | 413          | -     | -      | -          |
-| Gómez Arias, Nuria        | -           | 19            | 344          | -     | -      | -          |
-| Ortiz Guerra, Juan Antonio| -           | 27            | 419          | -     | -      | -          |
-| Páez Páez, Jesús          | -           | 21            | 364          | -     | -      | -          |
-| Piñero Calera, Borja      | -           | 33            | 969          | -     | -      | -          |
-| Ramos Berciano, Pablo     | -           | 31            | 389          | -     | -      | -          |
-
-### 2.1.- Evidencias de los indicadores
-A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
-
-#### 2.1.1.- Cálculo de LoC
-Para obtener el número exacto de LoC se ha ejecutado el comando git fame, el cual muestra una lista que sigue el siguiente formato:
-
-<p>Active files: AA</p>
-<p>Active lines: BB</p>
-Se muestra a continucación una tabla con el nombre de cada usuario y el número de líneas de codigo, de commits y de ficheros modificados; así como una distribución en tanto por cien de los mismos.
-
+</a>Texto del segundo apartado
 ## Integración con otros equipos<a name="id3">
 </a>Texto del segundo apartado
-## Descripción del sistema<a name="id4">
-</a>Texto del segundo apartado
+
+## Descripción del sistema<a name="id4"></a>
+Decide es una plataforma de voto electrónico seguro, que cumple una serie de garantías básicas, como la anonimidad y el secreto del voto. Está formado por varios módulos o subsistemas independientes conectados mediante API, simplificando los problemas y permitiendo la extensión en cualquier tecnología. Además, es un sistema de software libre con el código en GitHub (https://github.com/pabramber/decide-part-chiclana).
+
+Cada subsistema se encarga de una tarea concreta en el sistema de voto, aunque puede haber tareas que impliquen la coordinación entre dos o más subsistemas. Estos subsistemas son:
+* **Base:** Es el encargado de las funcionalidades comunes, teniendo un comportamiento similar al de una librería.
+* **Autenticación:** Es el encargado de autenticar a los votantes, de manera que no vote más de una vez o de que el votante puede votar en esa votación.
+* **Censo:** Es el encargado de controlar quién puede votar y quién no y quien lo ha hecho o no. Está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
+* **Votación:** Es el encargado de definir las preguntas y sus opciones.
+* **Cabina de votación:** Es el encargado de la interfaz para votar, permitiendo al votante votar de la forma más sencilla posible.
+* **Almacenamiento de votos:** Es el encargado de almacenar los votos cifrados en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto porque el voto estará cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no.
+* **Recuento:** Es el encargado de la parte criptográfica de una votación, de forma que no se pueda saber qué ha votado cada uno.
+* **Post-procesado:** Es el encargado de traducir los datos tras el recuento a un resultado coherente con la votación.
+* **Visualización de resultados:** Es el encargado de traducir los datos tras el post procesado a información más entendible.
+
+A continuación, se muestra un esquema con la relación simplificada de cada subsistema: 
+ 
+![esquema subsistemas ](https://github.com/pabramber/decide-part-chiclana/blob/master/resources/modulos.PNG)
+
+### Cambios desarrollados para el proyecto:  
+Con decide-part-chiclana-2 hemos llevado a cabo una evolución del proyecto Decide descrito anteriormente. Los cambios han sido realizados en los módulos de autenticación, post-procesado y visualización, desarrollando las siguientes funcionalidades:  
+1. **Autenticación y registro a través de htmls.** Se han creado vistas estáticas con las que te puedes logar y registrar, de forma que se validan distintas restricciones en estos formularios.
+![imagen](https://user-images.githubusercontent.com/99967600/206994381-a4b6630b-c450-4225-a261-1222b755ac8b.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206994446-4a08df4b-f5a8-4034-868d-f293aa05ec9b.png)
+  
+2. **Autenticación a través de redes sociales.** Como se ha visto en la imagen anterior, existe la posibilidad de autenticarse usando tanto una cuenta de Google como de Facebook.
+
+3. **Vista con todas las votaciones por votar de usuario autenticado.** En la página de inicio se muestra las votaciones propias que tiene el usuario logado.  
+![imagen](https://user-images.githubusercontent.com/99967600/206995671-33197931-5c97-423e-a431-31d4697fb587.png)
+
+4. **Api para usurio.** Api que dispone varios endpoints que permite disintas operaciones CRUD para los usuarios.
+
+5. **Varias funciones de postprocesado.** Se han implementado nuevas funciones de postprocesado como DHONDT, DROOP, borda para votaciones de preferencia, etc.
+![imagen](https://user-images.githubusercontent.com/99967600/206997296-1f4638ab-0220-4ba9-8d25-7a6d11fe72b6.png)
+
+6. **Más gráficas en visualizado.** Se han añadido más gráficas para visualizar los resultados.
+![imagen](https://user-images.githubusercontent.com/99967600/206997684-4e199bc0-3d64-4956-a7a9-2a5b3fcf744f.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206997863-cffadde0-c0f4-466b-8abe-618aef8a3e3d.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206997940-cc8c061f-c909-4487-9882-935aede210d8.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206998010-40627575-695a-4b43-b7e3-e63ff1eaa2e2.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206998131-2bd28638-6e16-4361-890e-bf6ca360cfa4.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206998217-e5ee8cb6-89fc-4d59-bd43-d6e1fbc7cca5.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206998312-c97d2944-5f3a-4165-b70d-2b9e2b361700.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206998392-e9cee2ad-7b39-4c83-aa1a-c047ae0200cc.png)
+![imagen](https://user-images.githubusercontent.com/99967600/206998485-4de1139c-120c-4870-aeb4-4abe733c7ce7.png)
+
+
 ## Visión global del proceso de desarrollo<a name="id5">
 </a>Texto del segundo apartado
 ## Entorno de desarrollo<a name="id6">
-</a>Todos los miembros de decide-part-chihclana-2 han usado el mismo entorno de desarrllo con algunas variaciones. Cuatros de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. Otro miembro usa Ubuntu desde un disco duro externo y el último miembro usa WSL, una máquina virtual que emula Ubuntu sobre un sistema Windows 11. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
-Para disponer de un entorno de desarrollo desde cero hay que realizar los siguientes pasos:
-* Tener un sistema operativo Ubuntu, a ser posible en su versión 20.04 e instalado en el disco duro de nuestro ordenador
-* Tener git instalado y habernos clonado el repositorio
-* Disponer de un editor de código, en nuestro caso Visual Studio Code
-* Tener instalado python y disponer de un entorno virtual creado
-* Cargar el entorno virtual de python para usarlo en el desarrollo
-* Instalar todos los requisitos del sistema mediante pip y el fichero requirements.txt
-* Crear la base de datos postgres y el usuario gestor de la base de datos
-* Configurar el local_settings de nuestro proyecto clonado con los datos de la base de datos creada
-* Aplicar las migraciones
-* Ejecutar el proyecto
-
-Las herramientas usadas han sido:
-* Ubuntu 20.04: como sistema operativo
-* WSL: como tecnología de virtualización de Ubuntu
-* Git: como gestor del código
-* GitHub: como gestor del código en remoto
-* GitHub Actions: como herramienta para la integración continua
-* Coverage: como herramienta de análisis de covertura de tests
-* Codacy: como herramienta de inspección de código
-* Visual Studio Code: como IDE
-* Pip: como gestor de paquetes Python
-* Postgres: como base de datos
-* Locust: como entorno de desarrollo de tests de carga
-* Selenium: como entorno de desarrollo de tests de vistas
-* Selenium IDE: como extensión para grabar los pasos de los tests de vistas
-* Docker: como herramienta de despligue en contenedores
-* Vagrant: como gestor de máquinas virtuales para desplegar el proyecto
-* Ansible: como aprovisionador de software para las máquinas virtuales que despliegan el proyecto
-
+</a>Texto del segundo apartado
 ## Gestión de incidencias<a name="id7">
 </a>Texto del segundo apartado
 ## Gestión del código fuente<a name="id8">

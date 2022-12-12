@@ -28,7 +28,7 @@
 |---------------------------|-------------|---------------|--------------|-------|--------|------------|
 | Gallardo Roco, Raúl       | -           | 20            | 413          | -     | -      | -          |
 | Gómez Arias, Nuria        | -           | 19            | 344          | -     | -      | -          |
-| Ortiz Guerra, Juan Antonio| 70           | 27            | 419          | 12     | 0      | Realizada Api de Usuarios, con todos los métodos CRUD del mismo.          |
+| Ortiz Guerra, Juan Antonio| 47           | 27            | 419          | 12     | 0      | Realizada Api de Usuarios, con todos los métodos CRUD del mismo.          |
 | Páez Páez, Jesús          | -           | 21            | 364          | -     | -      | -          |
 | Piñero Calera, Borja      | 50           | 33            | 969          | 10     | 1      | Vistas de registro y login, sistema de comprobacion de contraseñas, vista principal de usuario con votaciones activas          |
 | Ramos Berciano, Pablo     | -           | 31            | 389          | -     | -      | -          |

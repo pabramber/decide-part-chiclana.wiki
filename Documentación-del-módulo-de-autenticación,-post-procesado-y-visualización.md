@@ -112,8 +112,6 @@ Además de emplear las herramientas hasta ahora nombradas, también hemos trabaj
 
 Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y cómo hemos abordado todo el ciclo hasta tener ese cambio en producción:
 
-El cambio en cuestión es el de la creación de Votaciones para preguntas de “Sí” o “No”.
-
 1. Lo primero es asignar esta tarea a un miembro del equipo, y para ello se echa a suertes como se explicó anteriormente o se autoasigna si no es una de las funcionalidades pensadas inicialmente.
 2. Una vez que está asignada a un miembro, se crea una issue en el tablero de GitHub de github la persona a la que está asignada.
 3. A continuación, se desarrolla dicha tarea y pasa a la parte de “In progress”.

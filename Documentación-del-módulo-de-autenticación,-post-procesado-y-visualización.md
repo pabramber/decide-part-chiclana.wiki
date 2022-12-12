@@ -24,7 +24,15 @@
 </a>Los nuevas funcionalidades que hemos decido implementar hacen que el sistema sea más  funcional a las necesidades de las personas, ya que hemos empleados distintos algoritmos de procesado para los recuentos de votos, autenticación con usuario y redes sociales, una api de usuarios, una página principal para mejorar la visualización y accesibilidad de la aplicación, vistas de registro y login además de gráficas para la correcta visualización de votos electorales.
 
 ## Indicadores del proyecto<a name="id2">
-</a>Texto del segundo apartado
+| Miembro del equipo        | Horas       | Commits       | LoC          | Tests | Issues | Incremento |
+|---------------------------|-------------|---------------|--------------|-------|--------|------------|
+| Gallardo Roco, Raúl       | -           | 20            | 413          | -     | -      | -          |
+| Gómez Arias, Nuria        | -           | 19            | 344          | -     | -      | -          |
+| Ortiz Guerra, Juan Antonio| -           | 27            | 419          | -     | -      | -          |
+| Páez Páez, Jesús          | -           | 21            | 364          | -     | -      | -          |
+| Piñero Calera, Borja      | -           | 33            | 969          | -     | -      | -          |
+| Ramos Berciano, Pablo     | -           | 31            | 389          | -     | -      | -          |
+| TOTAL                     | -           | 151           | 2898         | -     | -      | -          |
 ## Integración con otros equipos<a name="id3">
 </a>Texto del segundo apartado
 

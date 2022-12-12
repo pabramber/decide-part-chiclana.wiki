@@ -21,7 +21,8 @@
 12. [Conclusiones y trabajo futuro](#id12)
 
 ## Resumen ejecutivo<a name="id1">
-</a>Texto del primer apartado
+</a>Los nuevas funcionalidades que hemos decido implementar hacen que el sistema sea más  funcional a las necesidades de las personas, ya que hemos empleados distintos algoritmos de procesado para los recuentos de votos, autenticación con usuario y redes sociales, una api de usuarios, una página principal para mejorar la visualización y accesibilidad de la aplicación, vistas de registro y login además de gráficas para la correcta visualización de votos electorales.
+
 ## Indicadores del proyecto<a name="id2">
 </a>Texto del segundo apartado
 ## Integración con otros equipos<a name="id3">

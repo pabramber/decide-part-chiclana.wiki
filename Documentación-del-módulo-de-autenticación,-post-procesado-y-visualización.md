@@ -98,7 +98,33 @@ Con decide-part-chiclana-2 hemos llevado a cabo una evolución del proyecto Deci
 ## Visión global del proceso de desarrollo<a name="id5">
 </a>Texto del segundo apartado
 ## Entorno de desarrollo<a name="id6">
-</a>Texto del segundo apartado
+</a>Todos los miembros de decide-part-chihclana-2 han usado el mismo entorno de desarrllo con algunas variaciones. Cuatros de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. Otro miembro usa Ubuntu desde un disco duro externo y el último miembro usa WSL, una máquina virtual que emula Ubuntu sobre un sistema Windows 11. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
+Para disponer de un entorno de desarrollo desde cero hay que realizar los siguientes pasos:
+* Tener un sistema operativo Ubuntu, a ser posible en su versión 20.04 e instalado en el disco duro de nuestro ordenador
+* Tener git instalado y habernos clonado el repositorio
+* Disponer de un editor de código, en nuestro caso Visual Studio Code
+* Tener instalado python y disponer de un entorno virtual creado
+* Cargar el entorno virtual de python para usarlo en el desarrollo
+* Instalar todos los requisitos del sistema mediante pip y el fichero requirements.txt
+* Crear la base de datos y el usuario gestor de la base de datos
+* Crear la base de datos postgres y el usuario gestor de la base de datos
+* Configurar el local_settings de nuestro proyecto clonado con los datos de la base de datos creada
+* Aplicar las migraciones
+* Ejecutar el proyecto
+
+Las herramientas usadas han sido:
+* Ubuntu 20.04: como sistema operativo
+* WSL: como tecnología de virtualización de Ubuntu
+* Git: como gestor del código
+* GitHub: como gestor del código en remoto
+* Visual Studio Code: como IDE
+* Pip: como gestor de paquetes Python
+* Postgres: como base de datos
+* Locust: como entorno de desarrollo de tests de carga
+* Selenium: como entorno de desarrollo de tests de vistas
+* Selenium IDE: como extensión para grabar los pasos de los tests de vistas
+
+
 ## Gestión de incidencias<a name="id7">
 </a>Texto del segundo apartado
 ## Gestión del código fuente<a name="id8">

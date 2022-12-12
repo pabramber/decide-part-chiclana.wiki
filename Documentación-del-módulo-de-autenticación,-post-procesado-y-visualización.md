@@ -95,8 +95,32 @@ Con decide-part-chiclana-2 hemos llevado a cabo una evolución del proyecto Deci
 ![imagen](https://user-images.githubusercontent.com/99967600/206998485-4de1139c-120c-4870-aeb4-4abe733c7ce7.png)
 
 
-## Visión global del proceso de desarrollo<a name="id5">
-</a>Texto del segundo apartado
+## Visión global del proceso de desarrollo<a name="id5"></a>
+Para desarrollar el proyecto, a nivel interno del subequipo de decide-part-chiclana-2, se realizo una repartición de las tareas sugeridas en la wiki, que son las tareas que están asignadas en el tablero del equipo.
+
+Para trabajar de manera conjunta, hemos usado las siguientes herramientas:
+* **WhatsApp:** Mediante un grupo formado por todos los integrantes del equipo, se he llevado a cabo el seguimiento y control del proyecto.  
+* **Discord:** A través de un servidor de esta herramienta, hemos realizado una serie de llamadas para solucionar las incidencias que nos han surgido durante el desarrollo del proyecto, consultar dudas al resto del equipo o intercambiar cualquier información relacionada con el proyecto.
+* **Issues:** Una vez definida la gestión de incidencias, se empezó a usar las propias herramientas que proporciona Github.
+* **Tablero:** Además de las issues, se empezó a usar el tablero.
+
+Además de emplear las herramientas hasta ahora nombradas, también hemos trabajado con:
+* **GitHub Actions:** Para la integración continua (ver sección Gestión de la construcción e integración continua).
+* **Codacy:** Para la gestión de la calidad. 
+* **Docker:** Para el despliegue de contenedores.
+* **Vagrant:** Para el despliegue en máquina virtuales.
+
+Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y cómo hemos abordado todo el ciclo hasta tener ese cambio en producción:
+
+El cambio en cuestión es el de la creación de Votaciones para preguntas de “Sí” o “No”.
+
+1. Lo primero es asignar esta tarea a un miembro del equipo, y para ello se echa a suertes como se explicó anteriormente o se autoasigna si no es una de las funcionalidades pensadas inicialmente.
+2. Una vez que está asignada a un miembro, se crea una issue en el tablero de GitHub de github la persona a la que está asignada.
+3. A continuación, se desarrolla dicha tarea y pasa a la parte de “In progress”.
+4. Una vez desarrollada esta tarea, se realiza un commit con el formato acordado (ver sección “Gestión del código fuente”).
+5. Después, se hace push a la rama correspondiente (la del miembro que ha desarrollado la funcionalidad) y se pasa esta issue a “Done”.
+6. A continuación, se siguen los pasos para integrar los cambios según la sección "Gestión del código fuente".
+
 ## Entorno de desarrollo<a name="id6">
 </a>Todos los miembros de decide-part-chihclana-2 han usado el mismo entorno de desarrllo con algunas variaciones. Cuatros de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. Otro miembro usa Ubuntu desde un disco duro externo y el último miembro usa WSL, una máquina virtual que emula Ubuntu sobre un sistema Windows 11. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
 Para disponer de un entorno de desarrollo desde cero hay que realizar los siguientes pasos:

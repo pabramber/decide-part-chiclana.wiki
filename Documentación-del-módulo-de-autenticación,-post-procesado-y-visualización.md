@@ -26,15 +26,24 @@
 ## Indicadores del proyecto<a name="id2">
 </a>Texto del segundo apartado
 ## Integración con otros equipos<a name="id3">
-</a></a>Se ha decidido integrarse conjuntamente todos los equipos que conforman decide-part-chiclana. La integración entre los equipos es mediante un repositorio común denominado [decide-part-chiclana](https://github.com/pabramber/decide-part-chiclana.git). Está integración se ha hecho posible gracias a los coordinadores de cada grupo que han tenido reuniones periódicas para establecer y coordinar correctamente el repositorio.
-
-Dentro del repositorio cada equipo tiene su rama, cada miembro de los equipos tiene su propia rama para sus feature. La gestión de está integración se encuentra definida paso a paso en el documento de [Gestión de la construcción e integración continua](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-la-construcción-e-integración-continua).
+</a>Texto del segundo apartado
 ## Descripción del sistema<a name="id4">
 </a>Texto del segundo apartado
 ## Visión global del proceso de desarrollo<a name="id5">
 </a>Texto del segundo apartado
 ## Entorno de desarrollo<a name="id6">
-</a>Texto del segundo apartado
+</a>Todos los miembros de decide-part-chihclana-2 han usado el mismo entorno de desarrllo con algunas variaciones. Cuatros de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. Otro miembro usa Ubuntu desde un disco duro externo y el último miembro usa WSL, una máquina virtual que emula Ubuntu sobre un sistema Windows 11. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
+Para disponer de un entorno de desarrollo desde cero hay que realizar los siguientes pasos:
+* Tener un sistema operativo Ubuntu, a ser posible en su versión 20.04 e instalado en el disco duro de nuestro ordenador
+* Tener git instalado y habernos clonado el repositorio
+* Disponer de un editor de código, en nuestro caso Visual Studio Code
+* Tener instalado python y disponer de un entorno virtual creado
+* Cargar el entorno virtual de python para usarlo en el desarrollo
+* Instalar todos los requisitos del sistema mediante pip y el fichero requirements.txt
+* Crear la base de datos y el usuario gestor de la base de datos
+* Configurar el local_settings de nuestro proyecto clonado con los datos de la base de datos creada
+* Aplicar las migraciones
+* Ejecutar el proyecto
 ## Gestión de incidencias<a name="id7">
 </a>Texto del segundo apartado
 ## Gestión del código fuente<a name="id8">
@@ -46,20 +55,6 @@ Dentro del repositorio cada equipo tiene su rama, cada miembro de los equipos ti
 ## Ejercicio de propuesta de cambio<a name="id11">
 </a>Texto del segundo apartado
 ## Conclusiones y trabajo futuro<a name="id12">
-</a>El proyecto decide ha sido la primera aproximación real que hemos tenido para enfrentarnos a la tarea de evolucionar código fuente heredado, en un lenguaje de programación desconocido para la mayoría de los miembros del equipo y empleando metodología de trabajo novedosa, como son los entornos virtuales de desarrollo.
-
-Además de a la evolución tecnológica, el desafío de coordinarnos entre distintos grupos de desarrolladores, teniendo que relacionarnos unos con otros, entender los requisitos solicitados, la arquitectura de Django y sobre todo, la difícil tarea de tomar decisiones y afrontar de manera autónoma los problemas que se nos han ido presentando a lo largo de estos meses de trabajo.
-
-Precisamente, la parte más complicada del trabajo entre diferentes equipos es la coordinación y la cohesión interna de cada subgrupo.
-
-En decide-part-chiclana, hemos sido afortunados en este última aspecto ya que todos hemos colaborado en el desarrollo de un entorno de trabajo adecuado y donde ha primado la cooperatividad y el compañerismo a la hora de la toma de decisiones y el desarrollo de las tareas de desarrollo. Compañerismo que viene denotado por tomar en conjunto todas las decisiones importantes, tanto positivas, como la configuración del entorno de trabajo, la política de commits, aportando información y colaborando en la redacción de los contenidos que sirvieran de vehículo para el correcto funcionamiento del proyecto. También hemos estado involucrados activamente en las decisiones más difíciles, como la configuración del sistema de integración continua y el despliegue en Render.
-
-Sin lugar a dudas, esta simulación tan real no puede más que aportarnos ese grado de madurez, sensatez, agilidad para la resolución de los problemas, que necesitaremos en breve al término del curso actual.
-
-Estas conclusiones del proyecto realmente son un análisis de las buenas y malas decisiones que hemos tomado durante el desarrollo del mismo. Ideas clave que podrían resumir la experiencia de trabajo en equipo en el grupo de decide-part-chiclana:
-
-Una buena relación interna de los miembros del equipo y externa con los demás compañeros, contribuyen a que le proyecto sea realizable en el tiempo estipulado, ya que favorece la implicación de todas las personas en el mismo. Una planificación adecuada ayuda a no delegar en pocas personas y a prevenir fallos desafortunados en momentos cruciales, como el despliegue.
-
-Como trabajo futuro dentro de nuestro subgrupo de visualización, nos gustaría implementar el maquetado completo de la web, así como el desarrollo de una aplicación móvil que pueda acercar la toma de decisiones, votaciones, en definitiva, la democracia, a las personas, para que así consigamos un mundo más ecuánime y cooperativo.
+</a>Texto del segundo apartado
 
 

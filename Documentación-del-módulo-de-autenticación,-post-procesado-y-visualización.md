@@ -47,10 +47,23 @@ Para disponer de un entorno de desarrollo desde cero hay que realizar los siguie
 * Tener instalado python y disponer de un entorno virtual creado
 * Cargar el entorno virtual de python para usarlo en el desarrollo
 * Instalar todos los requisitos del sistema mediante pip y el fichero requirements.txt
-* Crear la base de datos y el usuario gestor de la base de datos
+* Crear la base de datos postgres y el usuario gestor de la base de datos
 * Configurar el local_settings de nuestro proyecto clonado con los datos de la base de datos creada
 * Aplicar las migraciones
 * Ejecutar el proyecto
+
+Las herramientas usadas han sido:
+* Ubuntu 20.04: como sistema operativo
+* WSL: como tecnología de virtualización de Ubuntu
+* Git: como gestor del código
+* GitHub: como gestor del código en remoto
+* Visual Studio Code: como IDE
+* Pip: como gestor de paquetes Python
+* Postgres: como base de datos
+* Locust: como entorno de desarrollo de tests de carga
+* Selenium: como entorno de desarrollo de tests de vistas
+* Selenium IDE: como extensión para grabar los pasos de los tests de vistas
+
 ## Gestión de incidencias<a name="id7">
 </a>Texto del segundo apartado
 ## Gestión del código fuente<a name="id8">

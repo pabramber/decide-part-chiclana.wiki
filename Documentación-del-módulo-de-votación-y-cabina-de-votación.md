@@ -35,7 +35,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [García Oliva, Juan ](https://github.com/juangarcia16) | HH | XX | YY | ZZ | II | _Descripción breve_ 
 [Gavira Serrano, David](https://github.com/davidg43) | HH | XX | YY | ZZ | II | _Descripción breve_
 [Salazar Caballero, Alberto](https://github.com/albertsalazar) | HH | XX | YY | ZZ | II | _Descripción breve_
-[Toro Valle, Daniel](https://github.com/dantorval-us) | HH | 16 | 471 | 7 | II | 1. Votaciones de Sí/No.<br>  2. Almacenar en un fichero local los resultados de una votación.
+[Toro Valle, Daniel](https://github.com/dantorval-us) |  | 16 | 471 | 7 |  | 1. Votaciones de Sí/No.<br>  2. Almacenar en un fichero local los resultados de una votación.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
 ### 2. Integración con otros equipos <a name="2"></a>

@@ -22,6 +22,7 @@ La estructura del repositorio será la siguiente:
 * Title: Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos.
 * Body: Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender los cambios realizados.
 
+Respecto a los commits de merge o revert, se dejarán por defecto.
 
 Además, deberán tenerse en cuenta las siete reglas a la hora de redactar un commit de git:
 * Separa el título del cuerpo por una línea en blanco

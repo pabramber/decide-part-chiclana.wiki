@@ -30,7 +30,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Benítez Morales, Alberto](https://github.com/albertobemo7) | HH | XX | YY | ZZ | II | _Descripción breve_
+[Benítez Morales, Alberto](https://github.com/albertobemo7) | HH | XX | YY | ZZ | II | 1. Listado de votaciones a cada usuario <br> 2. Envío email confirmación voto
 [Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | HH | XX | YY | ZZ | II | 1. Votación Multiple <br> 2. Votación de imagenes
 [García Oliva, Juan ](https://github.com/juangarcia16) | HH | XX | YY | ZZ | II | _Descripción breve_ 
 [Gavira Serrano, David](https://github.com/davidg43) | HH | XX | YY | ZZ | II | _Descripción breve_

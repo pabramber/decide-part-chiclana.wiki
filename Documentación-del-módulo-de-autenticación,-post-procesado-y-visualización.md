@@ -26,7 +26,7 @@
 ## Indicadores del proyecto<a name="id2">
 | Miembro del equipo        | Horas       | Commits       | LoC          | Tests | Issues | Incremento |
 |---------------------------|-------------|---------------|--------------|-------|--------|------------|
-| Gallardo Roco, Raúl       | 55           | 20            | 413          | 6     | 2      | Funciones de postprocesado Borda y Hare, envio de email al registrarse y autenticacion por Google y Facebook.          |
+| Gallardo Roco, Raúl       | 55           | 20            | 413          | 6     | 3      | Funciones de postprocesado Borda y Hare, envio de email al registrarse y autenticacion por Google y Facebook.          |
 | Gómez Arias, Nuria        | 40           | 19            | 344          | 4     | 1      | Implementados 2 métodos de postporcesado y añadidas gráficas para la visualización de postporcesado         |
 | Ortiz Guerra, Juan Antonio| 47           | 27            | 419          | 12     | 1      | Realizada Api de Usuarios, con todos los métodos CRUD del mismo.          |
 | Páez Páez, Jesús          | 41          | 21            | 364          | 6     | 1      | Implementados 3 métodos de postprocesado y 2 gráficas para la visualización de votos          |

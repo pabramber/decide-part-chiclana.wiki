@@ -74,6 +74,21 @@ En nuestro equipo (decide-part-chiclana-3) hemos realizado una nueva implementac
 4. **Exportación de censo.** Ofrecemos la posibilidad de extraer los datos de censo de la base de datos para que el usuario pueda editarlo externamente o utilizarlo para otros fines administrativos.
 
 ### 3. Visión global del proceso de desarrollo <a name="3"></a>
+Para el reparto inicial de funcionalidades lo hicimos por deseo de cada desarrollador y por interés, al principio algunos desarrolladores del equipo no prestaban mucha atención al proyecto por tanto se lo comentamos y los que no prestaron excesiva atención fueron los últimos en escoger funcionalidades. También pensamos que esto es bueno para exprimir al máximo el potencial y la habilidad de cada desarrollador, aunque el grado dificultad de las funcionalidades de Censo no difieren mucho, consideramos que no habían funcionalidades mucho más difíciles o más fáciles que otras.
+
+Cuando ya teníamos claro que iba a implementar cada uno, pasamos a pensar y valorar las dependencias con otras funcionalidades y como atacar estas ventajas e inconvenientes que surgieran. Todo esto se realizó en una reunión inicial entre los desarrolladores del equipo Censo. A partir de ahí, comenzamos a desarrollar con las ideas claras y de manera colaborativa con los demás, siempre avisábamos a través de las herramientas de comunicación de nuestro estado y avances cada vez que realizábamos algo nuevo o modificábamos algo, si tocaba algo de otro desarrollador, con anterioridad se le informaba del problema y se le consultaba.
+
+Como herramientas de comunicación, hemos utilizado:
+* **WhatsApp:** Aquí decidimos que lo suyo era disponer de un grupo global de todos los subgrupos del proyecto pero en el que solo se encontraran los representantes/coordinadores de cada decide-part, esta decisión fue tomada porque pensamos que lo ideal era un grupo en el que se hablara poco para que el volumen de mensajes no fuera gigante y los mensajes importantes no se perdieran y fueran legibles por cada coordinador. Además de este grupo, cada decide-part contaba con otro grupo de WhatsApp con todos sus desarrolladores para poder informarse de las decisiones, problemas, etc. En general, poder llevar un seguimiento y control dentro de cada equipo.
+* **Discord:** Discord nos brindó la posibilidad de crear servidores para poder realizar reuniones, llamadas privadas, compartir pantallas, intercambiar archivos y chatear. En esta herramienta si optamos por hacer un servidor con absolutamente todos los integrantes de este proyecto, consideramos que aquí el volumen de mensajes era más gestionable al contar con diferentes salas de chats según el tipo de mensajes que se quieran intercambiar, además contábamos con distintas salas de llamada. Aún así, cada decide-part-chiclana, decidió crear otro servidor a parte, ya que cada grupo consideró que no tenía por qué compartir archivos, mensajes que a otros grupos no le iban a incumbir/importar ni necesitar.
+
+
+Además de emplear las herramientas hasta ahora nombradas, también hemos trabajado con:
+* **GitHub Actions:** Para la integración continua (ver sección Gestión de la construcción e integración continua).
+* **Codacy:** Para la gestión de la calidad. 
+* **Docker:** Para el despliegue de contenedores.
+* **Vagrant:** Para el despliegue en máquina virtuales.
+
 ### 4. Entorno de desarrollo <a name="4"></a>
 ### 5. Ejercicio de propuesta de cambio <a name="5"></a>
 ### 6. Conclusiones y trabajo futuro <a name="6"></a>

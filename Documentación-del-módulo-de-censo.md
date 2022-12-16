@@ -48,13 +48,30 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [decide-part-chiclana-2](https://github.com/pabramber/decide-part-chiclana): autenticación, post procesado y visualización
 
 ### 2. Descripción del sistema <a name="2"></a>
-El censo se encarga.....
+Decide es una plataforma de voto electrónico seguro, que cumple una serie de garantías básicas, como la anonimidad y el secreto del voto. Está formado por varios módulos o subsistemas independientes conectados mediante API, simplificando los problemas y permitiendo la extensión en cualquier tecnología. Además, es un sistema de software libre con el código en GitHub (https://github.com/pabramber/decide-part-chiclana).
+
+Cada subsistema se encarga de una tarea concreta en el sistema de voto, aunque puede haber tareas que impliquen la coordinación entre dos o más subsistemas. Estos subsistemas son:
+* **Base:** Es el encargado de las funcionalidades comunes, teniendo un comportamiento similar al de una librería.
+* **Autenticación:** Es el encargado de autenticar a los votantes, de manera que no vote más de una vez o de que el votante puede votar en esa votación.
+* **Censo:** Es el encargado de controlar quién puede votar y quién no y quien lo ha hecho o no. Está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
+* **Votación:** Es el encargado de definir las preguntas y sus opciones.
+* **Cabina de votación:** Es el encargado de la interfaz para votar, permitiendo al votante votar de la forma más sencilla posible.
+* **Almacenamiento de votos:** Es el encargado de almacenar los votos cifrados en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto porque el voto estará cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no.
+* **Recuento:** Es el encargado de la parte criptográfica de una votación, de forma que no se pueda saber qué ha votado cada uno.
+* **Post-procesado:** Es el encargado de traducir los datos tras el recuento a un resultado coherente con la votación.
+* **Visualización de resultados:** Es el encargado de traducir los datos tras el post procesado a información más entendible.
+
+A continuación, se muestra un esquema con la relación simplificada de cada subsistema: 
+ 
+![esquema subsistemas ](https://github.com/pabramber/decide-part-chiclana/blob/master/resources/modulos.PNG)
 
 Cambios realizados en el sistema:
-* Frontend de administración de censo
-* Grupos en censo para filtrado y agrupar: Se crea una nueva vista donde se ven todos los votantes dentro del censo y además todos los filtros donde se podrán agrupar esos votantes de distintas maneras.
-* Importación de censo desde excel
-* Exportación de censo
+En nuestro equipo (decide-part-chiclana-3) hemos realizado una nueva implementación de Censo, en específico, las siguientes funcionalidades:
+
+1. **Frontend de administración de censo.** En la url "/census" ofrecemos un panel de administración del Censo en el que se puede acceder a todas las funcionalidades implementadas, tales como, addición de nuevas personas al Censo, importación y exportación de censo y filtrado y reutilización de censos.
+2. **Grupos en censo para filtrado y agrupar.** Se crea una nueva vista donde se ven todos los votantes dentro del censo y además todos los filtros donde se podrán agrupar esos votantes de distintas maneras.
+3. **Importación de censo desde excel.** Si lo desea, el administrador puede importar directamente un fichero excel que contenga los registros de censo nuevos que quiera importar, eso sí, estos ficheros deben encontrarse correctamente formateados según los campos de la base de datos del sistema.
+4. **Exportación de censo.** Ofrecemos la posibilidad de extraer los datos de censo de la base de datos para que el usuario pueda editarlo externamente o utilizarlo para otros fines administrativos.
 
 ### 3. Visión global del proceso de desarrollo <a name="3"></a>
 ### 4. Entorno de desarrollo <a name="4"></a>

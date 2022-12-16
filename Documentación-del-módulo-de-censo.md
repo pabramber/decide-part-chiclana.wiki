@@ -28,6 +28,7 @@
 [6. Conclusiones y trabajo futuro](#6)   
 
 ### 1. Resumen ejecutivo <a name="1"></a>
+</a> La funcionalidad de Censo que hemos implementado permite asociar a votaciones y votantes para que después en el módulo de Votación se pueda conocer quién puede votar en una votación u otra. En más profundidad, permitimos crear nuevos censos, importar ya existentes a partir de ficheros excel, filtrar por distintos atributos de los usuarios, exportar los usuarios de los censos a un excel, realizar importaciones con LDAP y hacer reuso del censo para otras votaciones. Además ofrecemos una interfaz intuitiva.
 
 * ### Indicadores del proyecto
 
@@ -38,7 +39,7 @@ García de la Vega García, Francisco | HH | XX | YY | ZZ | II | Exportación de
 [López Diaz, Sergio](https://github.com/serlopdia) | 30 | 10 | 266 | 4 | 0 | Implementación de censos a partir de archivos excel.
 [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | HH | XX | YY | ZZ | II | Frontend de la vista Censo y creación de censo.
 Vidal Tevar, Gabriel | HH | XX | YY | ZZ | II | Importación de LDAP.
-Ortiz Pagador, Alejandro | HH | XX | YY | ZZ | II | Reutilización de censos para diferentes votaciones.
+Ortiz Pagador, Alejandro | HH | XX | YY | ZZ | II | Reutilización de censos para diferentes votaciones. (ABANDONÓ)
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
 * ### Integración con otros equipos

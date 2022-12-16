@@ -6,12 +6,12 @@
 ## Miembros del equipo
 | Miembro del equipo | Desempeño | Ponderación |
 | --- | --- | --- |
-| [Gallardo Roco, Raúl](https://github.com/raulgr23) | Desarrollador | N/A |
-| [Gómez Arias, Nuria](https://github.com/nurgomari) | Desarrollador | N/A |
-| [Ortiz Guerra, Juan Antonio](https://github.com/jaortiz1) | Desarrollador | N/A |
-| [Páez Páez, Jesús](https://github.com/Hesusu-ikie) | Desarrollador | N/A |
-| [Piñero Calera, Borja](https://github.com/borpincal) | Desarrollador | N/A |
-| [Ramos Berciano, Pablo](https://github.com/pabramber) | Desarrollador y coordinador | N/A |
+| [Gallardo Roco, Raúl](https://github.com/raulgr23) | Desarrollador | 10/10 |
+| [Gómez Arias, Nuria](https://github.com/nurgomari) | Desarrollador | 10/10 |
+| [Ortiz Guerra, Juan Antonio](https://github.com/jaortiz1) | Desarrollador | 10/10 |
+| [Páez Páez, Jesús](https://github.com/Hesusu-ikie) | Desarrollador | 10/10 |
+| [Piñero Calera, Borja](https://github.com/borpincal) | Desarrollador | 10/10 |
+| [Ramos Berciano, Pablo](https://github.com/pabramber) | Desarrollador y coordinador | 10/10 |
 
 ## Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 5

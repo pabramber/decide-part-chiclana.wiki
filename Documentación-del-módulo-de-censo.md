@@ -36,11 +36,11 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 García de la Vega García, Francisco | HH | XX | YY | ZZ | II | Exportación de todos los censos a un excel.
 [Marín Saltó, Roger](https://github.com/RogerMarin8) | HH | XX | YY | ZZ | II | Filtrado de censos por sus diferentes parámetros.
-[López Diaz, Sergio](https://github.com/serlopdia) | 30 | 10 | 266 | 4 | 0 | Implementación de censos a partir de archivos excel.
+[López Diaz, Sergio](https://github.com/serlopdia) | 30 | 10 | 266 | 4 | 4 | Implementación de censos a partir de archivos excel.
 [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | HH | XX | YY | ZZ | II | Frontend de la vista Censo y creación de censo.
 Vidal Tevar, Gabriel | HH | XX | YY | ZZ | II | Importación de LDAP.
 Ortiz Pagador, Alejandro | HH | XX | YY | ZZ | II | Reutilización de censos para diferentes votaciones. (ABANDONÓ)
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII |
+**TOTAL** | 30 | 10 | 266 | 4 | 4 |
 
 * ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
@@ -82,12 +82,22 @@ Como herramientas de comunicación, hemos utilizado:
 * **WhatsApp:** Aquí decidimos que lo suyo era disponer de un grupo global de todos los subgrupos del proyecto pero en el que solo se encontraran los representantes/coordinadores de cada decide-part, esta decisión fue tomada porque pensamos que lo ideal era un grupo en el que se hablara poco para que el volumen de mensajes no fuera gigante y los mensajes importantes no se perdieran y fueran legibles por cada coordinador. Además de este grupo, cada decide-part contaba con otro grupo de WhatsApp con todos sus desarrolladores para poder informarse de las decisiones, problemas, etc. En general, poder llevar un seguimiento y control dentro de cada equipo.
 * **Discord:** Discord nos brindó la posibilidad de crear servidores para poder realizar reuniones, llamadas privadas, compartir pantallas, intercambiar archivos y chatear. En esta herramienta si optamos por hacer un servidor con absolutamente todos los integrantes de este proyecto, consideramos que aquí el volumen de mensajes era más gestionable al contar con diferentes salas de chats según el tipo de mensajes que se quieran intercambiar, además contábamos con distintas salas de llamada. Aún así, cada decide-part-chiclana, decidió crear otro servidor a parte, ya que cada grupo consideró que no tenía por qué compartir archivos, mensajes que a otros grupos no le iban a incumbir/importar ni necesitar.
 
-
 Además de emplear las herramientas hasta ahora nombradas, también hemos trabajado con:
 * **GitHub Actions:** Para la integración continua (ver sección Gestión de la construcción e integración continua).
 * **Codacy:** Para la gestión de la calidad. 
 * **Docker:** Para el despliegue de contenedores.
 * **Vagrant:** Para el despliegue en máquina virtuales.
+
+Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y cómo hemos abordado todo el ciclo hasta tener ese cambio en producción:
+Hablaremos de la funcionalidad de importación de censo:
+
+1. Primeramente se debería de haber asignado esta tarea, como explicamos anteriormente, las funcionalidades se asignaron por preferencia, esta en concreto fue asignada a Sergio López porque pensó que podría llevarla correctamente.
+2. Una vez asignada, se crea una issue en el tablero de del proyecto, se le asigna a Sergio, se le añaden etiqueta de estado de aceptada y opcionalmente una descripción.
+3. Cuando Sergio empiece a realizar la tarea, cambiará la etiqueta a en trámite, y se pondrá a trabajar y a realizar sus cambios en el código.
+4. Una vez la finalice, realizará su commit tal como se describe en la estandarización de la gestión del código, realizará el push desde su repositorio local a su rama de desarrollador en remoto, cambiará la etiqueta de la issue de en trámite a cerrada y pasará esta issue en el tablero a Done.
+5. Después, Sergio, realizará una pull request a la rama de su grupo (decide-part-chiclana-3), que podrá valorar si aceptarla él mismo o avisar a cualquier otro integrante del grupo (decide-part-chiclana-3) para que se la revise.
+6. Cuando ya se haya realizado un incremento funcional aceptable y con volumen, se hará una pull request a la rama "master", esta, igualmente la puede aceptar el que la realiza u otra persona del proyecto, aunque es preferible que la acepte otra persona y aún más, que pertenezca al mismo subgrupo.
+7. Con todo esto, se podrá hacer otra pull request a la rama "deploy" para realizar el despliegue continuo en Render.
 
 ### 4. Entorno de desarrollo <a name="4"></a>
 ### 5. Ejercicio de propuesta de cambio <a name="5"></a>

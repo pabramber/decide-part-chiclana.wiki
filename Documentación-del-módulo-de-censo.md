@@ -91,7 +91,7 @@ Además de emplear las herramientas hasta ahora nombradas, también hemos trabaj
 Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y cómo hemos abordado todo el ciclo hasta tener ese cambio en producción:
 Hablaremos de la funcionalidad de importación de censo:
 
-1. Primeramente se debería de haber asignado esta tarea, como explicamos anteriormente, las funcionalidades se asignaron por preferencia, esta en concreto fue asignada a Sergio López porque pensó que podría llevarla correctamente.
+1. Primeramente se debería de haber asignado esta tarea, como explicamos anteriormente, las funcionalidades se asignaron por preferencia, esta en concreto fue asignada a [Sergio López Díaz](https://github.com/serlopdia) porque pensó que podría llevarla correctamente.
 2. Una vez asignada, se crea una issue en el tablero de del proyecto, se le asigna a Sergio, se le añaden etiqueta de estado de aceptada y opcionalmente una descripción.
 3. Cuando Sergio empiece a realizar la tarea, cambiará la etiqueta a en trámite, y se pondrá a trabajar y a realizar sus cambios en el código.
 4. Una vez la finalice, realizará su commit tal como se describe en la estandarización de la [gestión del código](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-del-c%C3%B3digo), realizará el push desde su repositorio local a su rama de desarrollador en remoto, cambiará la etiqueta de la issue de en trámite a cerrada y pasará esta issue en el tablero a Done.

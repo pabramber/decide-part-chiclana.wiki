@@ -76,8 +76,9 @@ Con decide-part-chiclana-1 hemos llevado a cabo una evolución del proyecto Deci
 6. **Votación de tipo imagen.** Se podrá generar un pregunta en la que las opciones sean imágenes, estas imágenes no se almacenan localmente así que tienen que ser proporcionadas a partir de URIs.
 7. **Votación por preferencia.** Esta nueva votación permite crear una pregunta a la cual le introduciremos sus posibles opciones y cuando guardemos la pregunta se crearán automáticamente todas las posibles ordenaciones de las opciones introducidas, para que así el usuario pueda elegir la que encaja con su mayor preferencia.
 8. **Votación por puntuación.** Este tipo de votación permite crear rápidamente votaciones en las que la pregunta tiene como posibles opciones los valores entre 0 y 10. Estas opciones son creadas automáticamente cuando se crea la pregunta.
-
-
+9. **Programación de inicio y fin automático de votación.** Se establecen dos campos nuevos a la clase votación para programar la fecha de inicio y de fin. Periódicamente estos campos serán comprobados cada minuto por el crontab, si la fecha de programación es igual o menor que la actual, modificará la fecha inicio o fin de la votacion. 
+10. **Creacion de Crontab.** Para que el crontab funcione correctamente, antes de runear el servidor se debe realizar el siguiente comando: 
+**./manage.py crontab add**; de esta manera se crea la tarea automatizada.
 ### 5. Visión global del proceso de desarrollo <a name="5"></a>
 Para desarrollar el proyecto, a nivel interno del subequipo de decide-part-chiclana-1, lo primero que hicimos fue repartir las 6 primeras funcionalidades de manera aleatoria con la herramienta de sorteos online https://echaloasuerte.com/. Tomamos esta decisión porque ningún miembro tenía especial interés en hacer una funcionalidad concreta, ya que ninguno teníamos demasiados conocimientos sobre Django e íbamos un poco a ciegas. Además, nos ahorraba posibles disputas. Las siguientes funcionalidades se las autoasignaba cada uno a medida que se iban ocurriendo.  
 

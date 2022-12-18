@@ -6,12 +6,12 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Benítez Morales, Alberto](https://github.com/albertobemo7) | N/A |
-| [Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | N/A |
-| [García Oliva, Juan ](https://github.com/juangarcia16) | N/A |
-| [Gavira Serrano, David](https://github.com/davidg43) | N/A |
-| [Salazar Caballero, Alberto](https://github.com/albertsalazar) | N/A |
-| [Toro Valle, Daniel](https://github.com/dantorval-us) | N/A |
+| [Benítez Morales, Alberto](https://github.com/albertobemo7) | 10 |
+| [Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | 10 |
+| [García Oliva, Juan ](https://github.com/juangarcia16) | 10 |
+| [Gavira Serrano, David](https://github.com/davidg43) | 10 |
+| [Salazar Caballero, Alberto](https://github.com/albertsalazar) | - |
+| [Toro Valle, Daniel](https://github.com/dantorval-us) | 10 |
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/pabramber/decide-part-chiclana) 

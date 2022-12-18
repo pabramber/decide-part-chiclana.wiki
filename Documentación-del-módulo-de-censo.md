@@ -124,7 +124,15 @@ La propuesta de cambio realizada en decide-part-chiclana-3 se puede ver en el m�
 Allí podemos escoger las diferentes opciones del censo:
 * **Crear un censo:**
 <img width="1359" alt="Captura de pantalla 2022-12-18 a las 20 37 24" src="https://user-images.githubusercontent.com/114169000/208315942-7088dabb-1781-40c1-bfcc-b0cd82e4f4eb.png">
+Y se añade directamente a la base de datos.
 
+* **Ver un censo en concreto:**
+* **Importar diferentes desde excel:**
+* **Exportar los censos:**
+* **Eliminar un censo:**
+* **Filtrar los censos:**
+
+Las otras dos opciones no funcionan debido al abandono del proyecto de dos participantes.
 ### 6. Conclusiones y trabajo futuro <a name="6"></a>
 
 El proyecto decide ha sido la primera experiencia real utilizando código heredado. Hemos utilizado por primera vez tanto metodologías como herramientas, por ejemplo, el uso de entornos virtuales de desarrollo.

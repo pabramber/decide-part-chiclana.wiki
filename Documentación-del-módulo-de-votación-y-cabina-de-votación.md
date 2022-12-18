@@ -40,8 +40,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 
 ### 2. Integración con otros equipos <a name="2"></a>
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [decide-part-chiclana-2](https://github.com/pabramber/decide-part-chiclana): _breve descripción de la integración_ 
-* [decide-part-chiclana-3](https://github.com/pabramber/decide-part-chiclana): _breve descripción de la integración_ 
+* [decide-part-chiclana-2](https://github.com/pabramber/decide-part-chiclana): con este subgrupo hemos estado colaborando continuamente puesto que sus módulos asignados se encontraban íntimamente ligados a los nuestros. Para empezar se han encargado de la autenticación de usuario, que nosotros hemos utilizado para ofrecer a los usuarios un listado de las votaciones en las que pueden votar. También se han encargado de implementar las distintas funciones de postprocesado y permitir que nuestros tipos de votaciones fueran correctamente procesadas, así como, posteriormente visualizadas con gráficos y datos estadísticos.
+* [decide-part-chiclana-3](https://github.com/pabramber/decide-part-chiclana): nuestra integración con este subgrupo se ha llevado a cabo simplemente por el módulo de censo, en el cual han realizado cambios para ofrecer mayor información de los votantes. Esta información ha sido integrado en nuestro módulo de cabina, en el listado de votaciones acorde a las votaciones en las que puede votar el usuario autenticado.
 
 ### 3. Resumen ejecutivo <a name="3"></a>
 El subgrupo correspondiente a decide-part-chiclana-1 ha realizado un trabajo organizado sobre los módulos de votación y cabina. Como resultado se han creado nuevos tipos de votaciones (binarias, de puntuación, por preferencia, de imágenes) y funcionalidades interesantes como una fecha automática de fin de votación, envío de emails tras realizar un voto, listado de votaciones abiertas al usuario (interfaz), lectura de votaciones a partir de archivo y guardado de votaciones en archivos de textos. Estas funcionalidades han sido debidamente integradas con las de otros subgrupos, que trabajaron en módulos interrelacionados como postprocesado, visualización, censo y autenticación.
@@ -72,6 +72,8 @@ Con decide-part-chiclana-1 hemos llevado a cabo una evolución del proyecto Deci
 4. **Envio confirmacón voto.** El usuario recibirá un email confirmando que su voto ha sido registrado correctamente a la dirección de correo electrónico establecido es su cuenta
 5. **Generación de una votación a partir de un archivo.** El administrador podrá subir un archivo de texto con la información necesaria para generar una votación de forma automática. 
 6. **Votación de tipo imagen.** Se podrá generar un pregunta en la que las opciones sean imágenes, estas imágenes no se almacenan localmente así que tienen que ser proporcionadas a partir de URIs.
+7. **Votación por preferencia.** Esta nueva votación permite crear una pregunta a la cual le introduciremos sus posibles opciones y cuando guardemos la pregunta se crearán automáticamente todas las posibles ordenaciones de las opciones introducidas, para que así el usuario pueda elegir la que encaja con su mayor preferencia.
+8. **Votación por puntuación.** Este tipo de votación permite crear rápidamente votaciones en las que la pregunta tiene como posibles opciones los valores entre 0 y 10. Estas opciones son creadas automáticamente cuando se crea la pregunta.
 
 
 ### 5. Visión global del proceso de desarrollo <a name="5"></a>

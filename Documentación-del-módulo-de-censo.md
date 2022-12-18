@@ -119,4 +119,12 @@ Pasos a seguir para tener el entorno de desarrollo de forma funcional.
 ### 5. Ejercicio de propuesta de cambio <a name="5"></a>
 ### 6. Conclusiones y trabajo futuro <a name="6"></a>
 
+El proyecto decide ha sido la primera experiencia real utilizando código heredado. Hemos utilizado por primera vez tanto metodologías como herramientas, por ejemplo, el uso de entornos virtuales de desarrollo.
+
+La parte más difícil de este proyecto ha sido la coordinación entre los distintos grupos. Aunque ya teníamos cierta experiencia, con el desarrollo de este proyecto hemos aprendido mucho más sobre esto. Desde el principio había que estar coordinados con los otros grupos, a parte, aprender la tecnología django y entender nuestra funcionalidad para realizarla lo mejor posible.
+
+Decide-part-3 ha tenido que afrontar el abandono de 2 integrantes, cosa que no nos ha afectado en el desarrollo de código ya que cada uno tenía una funcionalidad y no dependíamos de ellas. A la hora de hacer la documentación si lo hemos notado ya que hemos tenido que realizarla entre los 4 integrantes que hemos quedado. En general, la comunicación ha sido buena y hemos actuado bien como equipo, nos hemos ayudado mutuamente y hemos repartido las tareas de manera equitativa. A la hora de las entregas todos los miembros hemos estado presente y no hemos tenido problemas entre nosotros.
+
+Este proyecto real nos ha aportado madurez, sensatez y agilidad para la resolución de problemas cosa que nos resultará útil en nuestro futuro. 
+
 

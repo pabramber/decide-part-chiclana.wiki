@@ -27,9 +27,12 @@ Para poder incluir dependencias en el requirements.txt e incluir CSS en la aplic
 Tal y como se indica en la parte de [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gesti%C3%B3n-de-incidencias).
 
 ### 2. Empaquetado <a name="2"></a>
+A través del workflow release creamos directamente las entregas y el empaquetado.
 ### 3. Versionado <a name="3"></a>
-**X-BUILD.**
-* X: Número del mileston.
+`X.Y.Z`:
+* X: versiones mayores con cambios significativos
+* Y: versiones menores con cambios pequeños
+* Z: correciones de errores
 
 ### 4. Proceso de integración utilizado <a name="4"></a>
 

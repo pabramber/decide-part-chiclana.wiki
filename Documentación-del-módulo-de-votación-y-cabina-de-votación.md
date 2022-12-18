@@ -143,7 +143,7 @@ Para la preparación del entorno debemos usar el archivo requirements,txt con el
 Una vez hecho todo esto el entorno esta listo para trabajar.
 
 ### 7. Ejercicio de propuesta de cambio <a name="7"></a>
-
+1. **Copia de seguridad.** Se recopilarán todas las votaciones en un archivo de tipo jsony con una función se generará un clave de encriptación segura a partir de una frase conocida, los datos encriptados se guardarán en un servicio de almacenamiento de datos. Adicionalmente se podrá añadir una segunda función que comprimirá los datos con opciones y generará un hash para comprobar la integridad de los datos.
 
 ### 8. Conclusiones y trabajo futuro <a name="8"></a>
 A modo de conclusión, podemos destacar el inmenso aprendizaje adquirido a la hora de afrontar no solo un sistema heredado, como el que se nos presenta, sino también la facilidad del trabajo en equipo en este tipo de entornos gracias a la disponibilidad de útiles herramientas que nos permiten mantener una ágil comunicación, una integración continua cómoda y eficiente así como diversas formas de despligue de la aplicación.

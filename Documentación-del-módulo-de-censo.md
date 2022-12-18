@@ -35,7 +35,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 García de la Vega García, Francisco | HH | XX | YY | ZZ | II | Exportación de todos los censos a un excel.
-[Marín Saltó, Roger](https://github.com/RogerMarin8) | HH | XX | YY | ZZ | II | Filtrado de censos por sus diferentes parámetros.
+[Marín Saltó, Roger](https://github.com/RogerMarin8) | HH | XX | YY | 2 | 1 | Filtrado de censos por sus diferentes parámetros.
 [López Diaz, Sergio](https://github.com/serlopdia) | 30 | 10 | 266 | 4 | 4 | Implementación de censos a partir de archivos excel.
 [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | HH | 38 | YY | 2 | 1 | Frontend de la vista Censo y creación de censo.
 Vidal Tevar, Gabriel | HH | XX | YY | ZZ | II | Importación de LDAP.

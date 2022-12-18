@@ -70,7 +70,7 @@ Además, con le archivo realease.yml llevamos a cabo el lanzamiento de las versi
 ## Render
 Es una plataforma encargada de realizar los despliegue.
 
-El milestone 3 del proyecto decide del subgrupo decide-part-chiclana, está desplegado [aquí](https://decide-part-chiclana.onrender.com/admin).
+El milestone 3 del proyecto decide del subgrupo decide-part-chiclana, está desplegado [aquí](https://decide-part-chiclana.onrender.com).
 
 ### 6. Indicadores de calidad <a name="6"></a>
 * **Variables no utilizadas:**

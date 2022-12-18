@@ -31,13 +31,9 @@ Reunión presencial para redactar el "acta fundacional".
   * Salazar Caballero, Alberto
   * Toro Valle, Daniel
 * Acuerdos tomados:
-  * Acuerdo 2021-01-01: Se acuerdan las sanciones que se tomarán en caso de incumplimiento de lo establecido.
-  * Acuerdo 2021-01-02: Se acuerda cómo se tomarán las decisiones.
-  * Acuerdo 2021-01-03: Se acuerda cómo ayudar y motivar al resto del equipo.
-  * Acuerdo 2021-01-04: Se acuerda cómo establecer el nivel de implicación de cada miembro del equipo.
-  * Acuerdo 2021-01-05: Se acuerda cómo se gestionarán las comunicaciones.
-  * Acuerdo 2021-01-06: Se acuerda la elección de Juan García Oliva como director del proyecto con los otros equipos.
-  * Acuerdo 2021-01-07: Se acuerda la elección de Alberto Benítez Morales como coordinador con los otros equipos.
+  * Acuerdo 2021-01-01: Ver acuerdos tomados en el acta fundacional ([Acta fundacional.pdf](https://github.com/pabramber/decide-part-chiclana/files/10253656/Acta.fundacional.pdf)).
+  * Acuerdo 2021-01-02: Se acuerda la elección de Juan García Oliva como director del proyecto.
+  * Acuerdo 2021-01-03: Se acuerda la elección de Alberto Benítez Morales como coordinador con los otros equipos.
 
 ## ACTA 2021-02
 Reunión presencial para debatir y repartir las nuevas funcionalidades a implementar.
@@ -47,6 +43,8 @@ Reunión presencial para debatir y repartir las nuevas funcionalidades a impleme
   * García Oliva, Juan
   * Gavira Serrano, David
   * Salazar Caballero, Alberto
+
+
   * Toro Valle, Daniel
 * Acuerdos tomados:
   * Acuerdo 2021-02-01: Se acuerda que Alberto Salazar Caballero implementará votación por puntos.

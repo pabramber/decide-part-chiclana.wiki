@@ -40,7 +40,7 @@ García de la Vega García, Francisco | HH | XX | YY | ZZ | II | Exportación de
 [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | HH | 38 | YY | 2 | 1 | Frontend de la vista Censo y creación de censo.
 Vidal Tevar, Gabriel | HH | XX | YY | ZZ | II | Importación de LDAP.
 Ortiz Pagador, Alejandro | HH | XX | YY | ZZ | II | Reutilización de censos para diferentes votaciones. (ABANDONÓ)
-**TOTAL** | 60 | 25 | 602 | 7 | 6 |
+**TOTAL** | 60 | 25 | 602 | 8 | 7 |
 
 * ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:

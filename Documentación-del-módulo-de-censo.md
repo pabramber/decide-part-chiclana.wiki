@@ -143,4 +143,8 @@ Decide-part-3 ha tenido que afrontar el abandono de 2 integrantes, cosa que no n
 
 Este proyecto real nos ha aportado madurez, sensatez y agilidad para la resolución de problemas cosa que nos resultará útil en nuestro futuro. 
 
+En conclusión, destacamos la relación tanto interna en nuestro equipo como la externa entre los demás grupos a la hora de integrar dos o más funcionalidades. Relaciones que nos han permitido un buen desarrollo estructurado y evitar conflictos, elemento negativo en un proyecto.
+
+Como trabajo futuro dentro de nuestro subgrupo de Censo, nos gustaría implementar las dos funcionalidades que no hemos podido implementar por el abandono de miembros y así tener la funcionalidad completa.
+
 

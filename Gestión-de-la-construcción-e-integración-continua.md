@@ -18,7 +18,7 @@ Se identifican dos tipos de dependencias, las propias del proyecto y las externa
 
 **requirements.txt**  
 Como medida principal, las dependencias del proyecto se describirán en el fichero requirements.txt.
-Por ejemplo para el módulo Census hecho por el subgrupo decide-part-chiclana-3, se ha tenido que hacer uso de las librerías django-import-export (2.0), tablib (0.14.0), openpyxl (3.0.10).
+Por ejemplo para el módulo Census hecho por el subgrupo decide-part-chiclana-3, se ha tenido que hacer uso de las librerías django-import-export (2.0), tablib (0.14.0) y openpyxl (3.0.10).
 
 **Librerías externas**
 Hemos hecho uso de librerías de CSS para diferentes módulos, estos CSS se encuentran dentro de la carpeta static de cada módulo.

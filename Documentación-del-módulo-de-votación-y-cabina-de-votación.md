@@ -31,7 +31,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Benítez Morales, Alberto](https://github.com/albertobemo7) | HH | 14 | 314 | 4 | II | 1. Listado de votaciones a cada usuario <br> 2. Envío email confirmación voto
-[Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | 25 | 38 | 304 | 07 | 4 | 1. Generar una votación a partir de un archivo <br> 2. Votación de imagenes
+[Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | 52 | 38 | 304 | 07 | 4 | 1. Generar una votación a partir de un archivo <br> 2. Votación de imagenes
 [García Oliva, Juan ](https://github.com/juangarcia16) | 45 | 37 | 305 | 03 | 15 | 1. Implementar tipo de votación (deprecated) <br> 2. Implementar votación por preferencia <br> 3. Integrar votación por puntuación <br> 4. Configuración de despliegue en docker
 [Gavira Serrano, David](https://github.com/davidg43) | HH | XX | YY | ZZ | II | _Descripción breve_
 [Salazar Caballero, Alberto](https://github.com/albertsalazar) | HH | XX | YY | ZZ | II | _Descripción breve_

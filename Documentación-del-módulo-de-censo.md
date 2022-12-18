@@ -117,22 +117,9 @@ Pasos a seguir para tener el entorno de desarrollo de forma funcional.
   9. Configurar el archivo de local_settings.py con el usuario y base de datos que acabamos de crear. Configurar los puertos de salida y la url de ejecución de la apliación.
   10. Instalar Visual Studio Code. 
 ### 5. Ejercicio de propuesta de cambio <a name="5"></a>
+</a>Proponer un cambio en decide-part-chiclana implica crear una issue de tipo change como viene definido en [Gestión de incidencias](https://github.com/pabramber/decide-part-chiclana/wiki/Gestión-de-incidencias). 
+A modo de ejemplo tenemos esta issue: [Issue 154](https://github.com/pabramber/decide-part-chiclana/issues/154)
 
-La propuesta de cambio realizada en decide-part-chiclana-3 se puede ver en el módulo del censo. (url http://127.0.0.1:8000/census/)
-<img width="1359" alt="Captura de pantalla 2022-12-18 a las 20 34 10" src="https://user-images.githubusercontent.com/114169000/208315848-31ade235-a948-42a8-ae23-33fe42873baf.png">
-
-Allí podemos escoger las diferentes opciones del censo:
-* **Crear un censo:**
-<img width="1359" alt="Captura de pantalla 2022-12-18 a las 20 37 24" src="https://user-images.githubusercontent.com/114169000/208315942-7088dabb-1781-40c1-bfcc-b0cd82e4f4eb.png">
-Y se añade directamente a la base de datos.
-
-* **Ver un censo en concreto:**
-* **Importar diferentes desde excel:**
-* **Exportar los censos:**
-* **Eliminar un censo:**
-* **Filtrar los censos:**
-
-Las otras dos opciones no funcionan debido al abandono del proyecto de dos participantes.
 ### 6. Conclusiones y trabajo futuro <a name="6"></a>
 
 El proyecto decide ha sido la primera experiencia real utilizando código heredado. Hemos utilizado por primera vez tanto metodologías como herramientas, por ejemplo, el uso de entornos virtuales de desarrollo.

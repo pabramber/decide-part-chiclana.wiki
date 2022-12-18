@@ -6,15 +6,15 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Benítez Morales, Alberto](https://github.com/albertobemo7) | N/A |
-| [Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | N/A |
-| [García Oliva, Juan ](https://github.com/juangarcia16) | Aplica |
-| [Gavira Serrano, David](https://github.com/davidg43) | N/A |
-| [Salazar Caballero, Alberto](https://github.com/albertsalazar) | N/A |
-| [Toro Valle, Daniel](https://github.com/dantorval-us) | N/A |
+| [Benítez Morales, Alberto](https://github.com/albertobemo7) | 10 |
+| [Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | 10 |
+| [García Oliva, Juan ](https://github.com/juangarcia16) | 10 |
+| [Gavira Serrano, David](https://github.com/davidg43) | 10 |
+| [Salazar Caballero, Alberto](https://github.com/albertsalazar) | - |
+| [Toro Valle, Daniel](https://github.com/dantorval-us) | 10 |
 
-## Enlaces de interés
-* [Repositorio de código](https://github.com/pabramber/decide-part-chiclana)
+## Enlaces de interés:
+* [Repositorio de código](https://github.com/pabramber/decide-part-chiclana) 
 
 ## Índice
 [1. Indicadores del proyecto](#1)  
@@ -35,7 +35,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [García Oliva, Juan ](https://github.com/juangarcia16) | 45 | 37 | 305 | 03 | 15 | 1. Implementar tipo de votación (deprecated) <br> 2. Implementar votación por preferencia <br> 3. Integrar votación por puntuación <br> 4. Configuración de despliegue en docker
 [Gavira Serrano, David](https://github.com/davidg43) | HH | XX | YY | ZZ | II | _Descripción breve_
 [Salazar Caballero, Alberto](https://github.com/albertsalazar) | HH | XX | YY | ZZ | II | _Descripción breve_
-[Toro Valle, Daniel](https://github.com/dantorval-us) |  | 16 | 471 | 7 |  | 1. Votaciones de Sí/No.<br>  2. Almacenar en un fichero local los resultados de una votación.
+[Toro Valle, Daniel](https://github.com/dantorval-us) | 58 | 19 | 490 | 7 | 16 | 1. Votaciones de Sí/No.<br>  2. Almacenar en un fichero local los resultados de una votación.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
 ### 2. Integración con otros equipos <a name="2"></a>

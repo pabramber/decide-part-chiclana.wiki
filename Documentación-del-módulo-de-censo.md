@@ -100,6 +100,22 @@ Hablaremos de la funcionalidad de importación de censo:
 7. Con todo esto, se podrá hacer otra pull request a la rama "deploy" para realizar el despliegue continuo en Render.
 
 ### 4. Entorno de desarrollo <a name="4"></a>
+Los miembros del equipo de decide-part-chiclana-3 hemos optado por utilizar la misma configuración de Ubuntu para así intentar prevenir errores futuros debidos a versiones.
+
+En cuanto la forma de editar el código fuente y visualizar los cambios realizados en Decide se ha decidido crear una carpeta encargada de contener el repositorio de Decide. Todos los miembros del equipo utilizan Visual Studio Code para la edición del código. Para visualizar los cambios sobre el código se ejecuta el archivo manage.py con el comando runserver y se busca la url indicada en el archivo local_settings.py.
+
+Pasos a seguir para tener el entorno de desarrollo de forma funcional.
+ 1. Instalar una versión de Ubuntu, no importa si es en local o en una máquina virtual como podría ser VirtualBox.
+  2. Instalar Python 3.8.
+  3. Crear y activar un entorno virtual.
+  4. Clonar repositorio de decide-part-chiclana.
+  5. Instalar los requerimientos del proyecto. 
+  6. Instalar Postgres.
+  7. Abrir la línea de comando de Postgres. 
+  8. Crear un usuario de Postgres.
+  9. Crear una base de datos asociada a ese jugador.
+  9. Configurar el archivo de local_settings.py con el usuario y base de datos que acabamos de crear. Configurar los puertos de salida y la url de ejecución de la apliación.
+  10. Instalar Visual Studio Code. 
 ### 5. Ejercicio de propuesta de cambio <a name="5"></a>
 ### 6. Conclusiones y trabajo futuro <a name="6"></a>
 

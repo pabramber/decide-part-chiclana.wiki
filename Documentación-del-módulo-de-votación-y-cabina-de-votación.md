@@ -70,6 +70,9 @@ Con decide-part-chiclana-1 hemos llevado a cabo una evolución del proyecto Deci
 2. **Guardado de votación en un archivo del sistema.** Una vez que se ha hecho el recuento de una votación, es posible generar un archivo que se guardará en el servidor con los datos de ésta desde el panel de administración de las votaciones. Además, en la vista de cada votación se ha añadido la posibilidad de que abra este fichero en una ventana nueva del navegador y así poder descargarla.  
 3. **Listado de votaciones.** Una nueva vista con enlace 'booth/' en la que un usuario que ha iniciado sesión puede ver las votaciones abiertas en las que tiene permitido votar. Si no ha iniciado sesión se le redirigirá a una ventana de inicio de sesión.
 4. **Envio confirmacón voto.** El usuario recibirá un email confirmando que su voto ha sido registrado correctamente a la dirección de correo electrónico establecido es su cuenta
+5. **Generación de una votación a partir de un archivo.** El administrador podrá subir un archivo de texto con la información necesaria para generar una votación de forma automática. 
+6. **Votación de tipo imagen.** Se podrá generar un pregunta en la que las opciones sean imágenes, estas imágenes no se almacenan localmente así que tienen que ser proporcionadas a partir de URIs.
+
 
 ### 5. Visión global del proceso de desarrollo <a name="5"></a>
 Para desarrollar el proyecto, a nivel interno del subequipo de decide-part-chiclana-1, lo primero que hicimos fue repartir las 6 primeras funcionalidades de manera aleatoria con la herramienta de sorteos online https://echaloasuerte.com/. Tomamos esta decisión porque ningún miembro tenía especial interés en hacer una funcionalidad concreta, ya que ninguno teníamos demasiados conocimientos sobre Django e íbamos un poco a ciegas. Además, nos ahorraba posibles disputas. Las siguientes funcionalidades se las autoasignaba cada uno a medida que se iban ocurriendo.  

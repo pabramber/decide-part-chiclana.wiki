@@ -38,8 +38,10 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Toro Valle, Daniel](https://github.com/dantorval-us) | 58 | 19 | 490 | 7 | 16 | 1. Votaciones de Sí/No.<br>  2. Almacenar en un fichero local los resultados de una votación.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
+Cabe mencionar que todos estos indicadores han sido obtenidos gracias a la herramienta git fame.
+
 ### 2. Integración con otros equipos <a name="2"></a>
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
+Nuestra integración surge a raíz de la creación de un único repositorio para todos los subgrupos en el que hemos tenido que mantener una integración continua. Los equipos con los que se ha integrado y los motivos por lo que lo ha hecho son: 
 * [decide-part-chiclana-2](https://github.com/pabramber/decide-part-chiclana): con este subgrupo hemos estado colaborando continuamente puesto que sus módulos asignados se encontraban íntimamente ligados a los nuestros. Para empezar se han encargado de la autenticación de usuario, que nosotros hemos utilizado para ofrecer a los usuarios un listado de las votaciones en las que pueden votar. También se han encargado de implementar las distintas funciones de postprocesado y permitir que nuestros tipos de votaciones fueran correctamente procesadas, así como, posteriormente visualizadas con gráficos y datos estadísticos.
 * [decide-part-chiclana-3](https://github.com/pabramber/decide-part-chiclana): nuestra integración con este subgrupo se ha llevado a cabo simplemente por el módulo de censo, en el cual han realizado cambios para ofrecer mayor información de los votantes. Esta información ha sido integrado en nuestro módulo de cabina, en el listado de votaciones acorde a las votaciones en las que puede votar el usuario autenticado.
 

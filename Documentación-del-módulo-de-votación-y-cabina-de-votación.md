@@ -30,13 +30,13 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Benítez Morales, Alberto](https://github.com/albertobemo7) | 52 | 14 | 314 | 4 | 7 | 1. Listado de votaciones a cada usuario <br> 2. Envío email confirmación voto
+[Benítez Morales, Alberto](https://github.com/albertobemo7) | 53 | 14 | 314 | 4 | 7 | 1. Listado de votaciones a cada usuario <br> 2. Envío email confirmación voto
 [Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | 52 | 38 | 304 | 07 | 4 | 1. Generar una votación a partir de un archivo <br> 2. Votación de imagenes
 [García Oliva, Juan ](https://github.com/juangarcia16) | 56 | 37 | 305 | 03 | 16 | 1. Implementar tipo de votación (deprecated) <br> 2. Implementar votación por preferencia <br> 3. Integrar votación por puntuación <br> 4. Configuración de despliegue en docker
 [Gavira Serrano, David](https://github.com/davidg43) | 50 | 20 | 498 | 04 | 07 | 1. Comienzo y fin automatizado de votaciones.<br> 2. Modificación de filtros de votaciones.  
 [Salazar Caballero, Alberto](https://github.com/albertsalazar) | - | - | - | - | - | -
 [Toro Valle, Daniel](https://github.com/dantorval-us) | 58 | 19 | 490 | 7 | 16 | 1. Votaciones de Sí/No.<br>  2. Almacenar en un fichero local los resultados de una votación.
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII |
+**TOTAL** | 269 | 128 | 1911 | 25 | 50 |
 
 Cabe mencionar que todos estos indicadores han sido obtenidos gracias a la herramienta git fame.
 

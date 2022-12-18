@@ -64,7 +64,9 @@ En el **README.md** hemos incorporado los badges que provee codacy para reflejar
 ![image](https://user-images.githubusercontent.com/80700847/203788878-397aa7ac-ad4c-4ee3-b9ce-268b2ada20df.png)
 
 ## Github Actions
-Con Github Actions nos aseguramos que cada vez que se realiza una pull request el código pasa los test y migraciones necesarias para que se pueda hacer el despliegue de forma correcta.
+Con Github Actions nos aseguramos que cada vez que se realiza push a la rama master el código pasa los test y migraciones necesarias para que el código que se integra de la forma correcta. Para ello configuramos un archivo llamado django.yml, encargado de instalar todas las dependencias y requerimientos que necesarios para el correcto funcionamiento de la aplicación, además de ejecutar los test y asegurarse que todos funcionan de forma correcta.
+
+Además, con le archivo realease.yml llevamos a cabo el lanzamiento de las versiones.
 ## Render
 Es una plataforma encargada de realizar los despliegue.
 

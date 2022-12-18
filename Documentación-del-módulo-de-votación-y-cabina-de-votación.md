@@ -32,7 +32,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Benítez Morales, Alberto](https://github.com/albertobemo7) | HH | 14 | 314 | 4 | II | 1. Listado de votaciones a cada usuario <br> 2. Envío email confirmación voto
 [Casamitjana Benítez, Juan José](https://github.com/JuanJoCasamitjana) | 52 | 38 | 304 | 07 | 4 | 1. Generar una votación a partir de un archivo <br> 2. Votación de imagenes
-[García Oliva, Juan ](https://github.com/juangarcia16) | 45 | 37 | 305 | 03 | 16 | 1. Implementar tipo de votación (deprecated) <br> 2. Implementar votación por preferencia <br> 3. Integrar votación por puntuación <br> 4. Configuración de despliegue en docker
+[García Oliva, Juan ](https://github.com/juangarcia16) | 56 | 37 | 305 | 03 | 16 | 1. Implementar tipo de votación (deprecated) <br> 2. Implementar votación por preferencia <br> 3. Integrar votación por puntuación <br> 4. Configuración de despliegue en docker
 [Gavira Serrano, David](https://github.com/davidg43) | 48 | 20 | 498 | ZZ | II | _Descripción breve_
 [Salazar Caballero, Alberto](https://github.com/albertsalazar) | HH | XX | YY | ZZ | II | _Descripción breve_
 [Toro Valle, Daniel](https://github.com/dantorval-us) | 58 | 19 | 490 | 7 | 16 | 1. Votaciones de Sí/No.<br>  2. Almacenar en un fichero local los resultados de una votación.
@@ -44,7 +44,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [decide-part-chiclana-3](https://github.com/pabramber/decide-part-chiclana): _breve descripción de la integración_ 
 
 ### 3. Resumen ejecutivo <a name="3"></a>
-El subgrupo correspondiente a decide-part-chiclana-1 ha realizado un trabajo organizado sobre los módulos de votación y cabina. Como resultado se han creado nuevos tipos de votaciones (binarias, de puntuación, por preferencia, de múltiples preguntas) y funcionalidades interesantes como una fecha automática de fin de votación, envío de emails tras realizar un voto, listado de votaciones abiertas al usuario... Estas funcionalidades han sido debidamente integradas con las de otros subgrupos, que trabajaron en módulos interrelacionados como postprocesado, visualización y censo.
+El subgrupo correspondiente a decide-part-chiclana-1 ha realizado un trabajo organizado sobre los módulos de votación y cabina. Como resultado se han creado nuevos tipos de votaciones (binarias, de puntuación, por preferencia, de imágenes) y funcionalidades interesantes como una fecha automática de fin de votación, envío de emails tras realizar un voto, listado de votaciones abiertas al usuario (interfaz), lectura de votaciones a partir de archivo y guardado de votaciones en archivos de textos. Estas funcionalidades han sido debidamente integradas con las de otros subgrupos, que trabajaron en módulos interrelacionados como postprocesado, visualización, censo y autenticación.
 
 ### 4. Descripción del sistema <a name="4"></a>
 Decide es una plataforma de voto electrónico seguro, que cumple una serie de garantías básicas, como la anonimidad y el secreto del voto. Está formado por varios módulos o subsistemas independientes conectados mediante API, simplificando los problemas y permitiendo la extensión en cualquier tecnología. Además, es un sistema de software libre con el código en GitHub (https://github.com/pabramber/decide-part-chiclana).

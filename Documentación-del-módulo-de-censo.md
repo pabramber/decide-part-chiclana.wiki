@@ -9,10 +9,10 @@
 ## Miembros del equipo
 | Miembro del equipo | Implicación |
 | --- | --- |
-| [García de la Vega García, Francisco](https://github.com/franciscogvg6) | N/A |
-| [Marín Saltó, Roger](https://github.com/RogerMarin8) | N/A |
-| [López Diaz, Sergio](https://github.com/serlopdia) | N/A |
-| [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | N/A |
+| [García de la Vega García, Francisco](https://github.com/franciscogvg6) | 9 |
+| [Marín Saltó, Roger](https://github.com/RogerMarin8) | 9 |
+| [López Diaz, Sergio](https://github.com/serlopdia) | 9 |
+| [Vega Rodríguez, Álvaro](https://github.com/alvvegrod) | 10 |
 | Vidal Tevar, Gabriel | N/A |
 | Ortiz Pagador, Alejandro | N/A |
 
